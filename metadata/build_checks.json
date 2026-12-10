@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-08",
+  "status": "local_review_preview",
+  "scientific_analyses_run_during_build": false,
+  "copied_files": 229,
+  "all_copies_sha256_match_sources": true,
+  "processed_input_files": 53,
+  "submitted_tiff_files": 10,
+  "checked_python_syntax": [
+    "code/checked/fixed_scores_exact.py",
+    "code/checked/fixed_scores_normal_approx.py",
+    "code/checked/pca_before_after.py",
+    "tools/verify_archive.py"
+  ],
+  "broken_active_document_links": [],
+  "uploaded": false,
+  "full_manuscript_reproduction": false,
+  "historical_runner_warning": "Fig 6/8 collector failed; see collection_status.json, not stale audit_status.json.",
+  "supplement_20261209": {
+    "date": "2026-12-09",
+    "scope": "figure_images_and_corresponding_scripts_io",
+    "added_figure_files": 34,
+    "figure_scripts": [
+      "code/historical/original_ml_code/FFS.py",
+      "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/FFS.py",
+      "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/3gene/3gene_plot_roc_auc.py",
+      "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/RISK6Gene_ScoreTable/Risk6_score_roc.py"
+    ],
+    "submitted_tiffs_modified": false,
+    "checksum_manifest_entries": 311
+  }
+}

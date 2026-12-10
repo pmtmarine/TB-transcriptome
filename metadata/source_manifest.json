@@ -1,0 +1,1615 @@
+{
+  "collections": [
+    "publication_package",
+    "code_subset",
+    "fixed_score_run",
+    "figure_audit",
+    "merged_review"
+  ],
+  "copied_files": [
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/analysis/2.get-geodata/new_data/GSE40553/GSE40553_series_matrix.pheno.txt",
+      "archive_path": "data/extracted/analysis/2.get-geodata/new_data/GSE40553/GSE40553_series_matrix.pheno.txt",
+      "size_bytes": 202038,
+      "sha256": "eba9f46b3c29658c20698afbc00e10edd32a5fd45de220332c8b451998c551e7"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/analysis/2.get-geodata/new_data/GSE40553/GSE40553_split_gene_matrix.txt",
+      "archive_path": "data/extracted/analysis/2.get-geodata/new_data/GSE40553/GSE40553_split_gene_matrix.txt",
+      "size_bytes": 53569730,
+      "sha256": "2672da7f0b750f82c19e923e88a3ec0a4ac4547ae24d181d1a4bdb11783857c7"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/analysis/2.get-geodata/new_data/GSE62147/GSE62147_gene_expression.txt",
+      "archive_path": "data/extracted/analysis/2.get-geodata/new_data/GSE62147/GSE62147_gene_expression.txt",
+      "size_bytes": 11421753,
+      "sha256": "454edc80f2dce76326b977295f9e6d383fe4c66d5b76a155b438e7420d86459c"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/analysis/2.get-geodata/new_data/GSE62147/GSE62147_series_matrix.pheno.txt",
+      "archive_path": "data/extracted/analysis/2.get-geodata/new_data/GSE62147/GSE62147_series_matrix.pheno.txt",
+      "size_bytes": 56926,
+      "sha256": "b9e50a911463a0a81ddbc06976bc1dfdc467a48f7c0470f4bc924f6796c1b081"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/all_merge_expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/all_merge_expr.txt",
+      "size_bytes": 123236405,
+      "sha256": "167d313e11603ff9638aa0a75b8116a8e8a128d6fa8ade04dcf12c9bc94b0e26"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/data.list",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/data.list",
+      "size_bytes": 290,
+      "sha256": "c2cf177f031cd22b14636a7b75073fea95130f09fdbc1593796e7b1d613d1adc"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE107995.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE107995.expr.txt",
+      "size_bytes": 24147266,
+      "sha256": "62dd8c92fc74b9e9cae1234ac4281f800ec082b1af9684c52cd97b0381e629a9"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE107995.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE107995.pheno.txt",
+      "size_bytes": 3768,
+      "sha256": "bcbdbccaf332f01569b09acb0b1e76914019fea3a622e35de16a30d13a1358d5"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE114192.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE114192.expr.txt",
+      "size_bytes": 16622592,
+      "sha256": "bb34c19f9bc08c208bb472a2e44ca35667a773d374172b11f255396457150a0e"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE114192.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE114192.pheno.txt",
+      "size_bytes": 1347,
+      "sha256": "8f642c1eba85ad2033ec7cb445713011368e5c83034fc09be74aee4e9b83894e"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE28623.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE28623.expr.txt",
+      "size_bytes": 14910891,
+      "sha256": "d888dec0f9fed2dd4247fe2f569d2bdd98f36391ffe05505a829de2a3ce53f78"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE28623.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE28623.pheno.txt",
+      "size_bytes": 1283,
+      "sha256": "33fd760f8a71278ad58c424d08ae1ee342fe0297d04137421ab555627b5f865f"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE41055.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE41055.expr.txt",
+      "size_bytes": 3248215,
+      "sha256": "86ba5e6e859555595dc49082d8b3e40df62fa8bdd288cd55ea748592dee5ce13"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE41055.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE41055.pheno.txt",
+      "size_bytes": 316,
+      "sha256": "ae14c264cdb883a309fb5ec8c1a902617e9d557696a98085eb8e46db8d636b98"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE56153.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE56153.expr.txt",
+      "size_bytes": 7453701,
+      "sha256": "c366f37bfce95daee8037d42cd11486d3afd49450121d528ddd30d47a23d62f7"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE56153.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE56153.pheno.txt",
+      "size_bytes": 613,
+      "sha256": "15798e68e74806167af34ff61cb271642993d55a76fc6ff3dec5b0abde2d330d"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE62525.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE62525.expr.txt",
+      "size_bytes": 1663564,
+      "sha256": "7fda08b0cb3e946503f540ab7f49ba79826711a3185b63e1b5ae68bba6cc3028"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE62525.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE62525.pheno.txt",
+      "size_bytes": 250,
+      "sha256": "b758bc9a12a09a2b3e6ebf8fb37ce8b523f430f76ae1d1f8edcf577b0626d7bd"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE83456.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE83456.expr.txt",
+      "size_bytes": 26385751,
+      "sha256": "2e6935276f08b65c4343828cf3719d7404774c8940e379e1a796fab042e7e41f"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE83456.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/GSE83456.pheno.txt",
+      "size_bytes": 1808,
+      "sha256": "6591e24f6eb74bfc35a9dd190e50130f8b7a5eac3d091092860f8f35b4514f73"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/merged_control_expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/merged_control_expr.txt",
+      "size_bytes": 66993599,
+      "sha256": "c3cc3a6d7afe27b3e1cb60186d91b129eb105b0029f6fdef87dd6713bc8fb3d5"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/merged_expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/merged_expr.txt",
+      "size_bytes": 56343267,
+      "sha256": "f9ce65080358d3e1c36b8a142e449759d1bc7a4c9921e4d0214b6800b7fdee0b"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_1.TB.vs.Control/TB_Control.pheno",
+      "archive_path": "data/extracted/core/COCONUT_1.TB.vs.Control/TB_Control.pheno",
+      "size_bytes": 9271,
+      "sha256": "cb6e67bd843f34f0ab1e5fb2d5ba8bff3ebece9c7b28905cd755129c10b3fb8e"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/all_merge_expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/all_merge_expr.txt",
+      "size_bytes": 136895954,
+      "sha256": "acf5431f621e1a498a56d89584b007cc4fa629d5211b00885fff6dbe160f1b25"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/data.list",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/data.list",
+      "size_bytes": 176,
+      "sha256": "dd0dc991c4dba458c7516b756acc5342517b0e7a3caa8622d9c7dfc76990b59a"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE107995.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE107995.expr.txt",
+      "size_bytes": 32297063,
+      "sha256": "cf89b9293aeeff740a60b0650db42f3cf7e74c138f941e435b05d913d952add5"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE107995.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE107995.pheno.txt",
+      "size_bytes": 3999,
+      "sha256": "b18b069109f61ddf9ea621176fe1669152cb9d18f885abc1b892904e311c4459"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE152532.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE152532.expr.txt",
+      "size_bytes": 15525758,
+      "sha256": "c2765ead2006013f2720778766d7a64a40650fd2da11ac5f2a3199554a6325d4"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE152532.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE152532.pheno.txt",
+      "size_bytes": 1361,
+      "sha256": "fba5adf2256e4ef8309358d3d85693156c45d3ecd50f74409893056770aef4b4"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE19491.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE19491.expr.txt",
+      "size_bytes": 30476771,
+      "sha256": "a475122bf1d92ea45a53b436d09d5ea6aad50e9d1f4fa18dc3ed580d9c9ff4eb"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE19491.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE19491.pheno.txt",
+      "size_bytes": 2211,
+      "sha256": "46a1f4af353f9e1db4a89aad819927087af86bcd360fd9d4f9e84dc7d5529fa4"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE37250.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE37250.expr.txt",
+      "size_bytes": 37377887,
+      "sha256": "b9e93cfa89718170f22a6a54c1153ea78d2038eb5b8597a6ac7e148dd207de59"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE37250.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/GSE37250.pheno.txt",
+      "size_bytes": 2525,
+      "sha256": "c16a58fe2ca94ba739dc329dfad859ffc3a3599a58d63f011b7f318a35b69f69"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/merged_control_expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/merged_control_expr.txt",
+      "size_bytes": 80421961,
+      "sha256": "d9e27d7546176b08d5e55210593481f6efc59b735b8723e52858ce559151c109"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/merged_expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/merged_expr.txt",
+      "size_bytes": 56562342,
+      "sha256": "08c2aed5636d0353f30fcbfaa96a21b19f491b9c37aca9e0a267511dcea735f7"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/TB_LTBI.pheno",
+      "archive_path": "data/extracted/core/COCONUT_2.TB.vs.LTBI/TB_LTBI.pheno",
+      "size_bytes": 10039,
+      "sha256": "1890199c65282f7f0d3e720fe853a91cdb738844bbf9319b96b183ead3c7b820"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/all_merge_expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/all_merge_expr.txt",
+      "size_bytes": 90947645,
+      "sha256": "2cbcf7aae189b59a8c25cd48600707cfa8da7cc81c61f9cba856f7224f6ac4f3"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/data.list",
+      "archive_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/data.list",
+      "size_bytes": 93,
+      "sha256": "d77d0765d247c014a67ff89b64cc2c137e5af691e7e577fe3ec59bf1b23dd53c"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/GSE107995.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/GSE107995.expr.txt",
+      "size_bytes": 41162115,
+      "sha256": "f6c4456041a9ba7b48d7d3c56812dfc0738097ed1a5dc8823f052a64e90b87a4"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/GSE107995.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/GSE107995.pheno.txt",
+      "size_bytes": 5228,
+      "sha256": "d37a0c84f8977d2dfd737ee17b3283344ca75ebecdf9f08d86b1d66cbda5f244"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/GSE19491.expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/GSE19491.expr.txt",
+      "size_bytes": 14597989,
+      "sha256": "bc8dda302b71bcfe275695ec8fcecd539e617a4f0dd1828cd5f8a869c0fe4f47"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/GSE19491.pheno.txt",
+      "archive_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/GSE19491.pheno.txt",
+      "size_bytes": 1162,
+      "sha256": "df427a43801e4446dcf83309f6e71b46716fd190220406c9c35d608c5e6c2880"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/LTBI_Control.pheno",
+      "archive_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/LTBI_Control.pheno",
+      "size_bytes": 6371,
+      "sha256": "b3f2d872459be3067f349e0ddebde8576a45dc3f9fa068c6d03a326735d2025f"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/merged_control_expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/merged_control_expr.txt",
+      "size_bytes": 28701488,
+      "sha256": "a86fe8649db3c16d83188f3bd8026c1232077fbe3e9d6dde8c63202d5141a68c"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/merged_expr.txt",
+      "archive_path": "data/extracted/core/COCONUT_3.LTBI.vs.Control/merged_expr.txt",
+      "size_bytes": 62367051,
+      "sha256": "03986b0630c60459a9a366c14b6baff768b87da9fad72d8162b3e1062eef0809"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/external/TB_revision_external_files_20260707/GSE144127_pheno.txt",
+      "archive_path": "data/extracted/external/TB_revision_external_files_20260707/GSE144127_pheno.txt",
+      "size_bytes": 9525,
+      "sha256": "a194e3bb8bcbf7ba9daee8d48f1a680c9f22f34b4cfe4d1e9ef1b9a3d593f03b"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/external/TB_revision_external_files_20260707/GSE144127_TPM_correct_symbol.txt",
+      "archive_path": "data/extracted/external/TB_revision_external_files_20260707/GSE144127_TPM_correct_symbol.txt",
+      "size_bytes": 149848692,
+      "sha256": "f8d6b62b34a52277bb7cf7ddadeded4cc176e017f54565919e34306bb555a5b8"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/external/TB_revision_external_files_20260707/GSE19491_split_gene_matrix.txt",
+      "archive_path": "data/extracted/external/TB_revision_external_files_20260707/GSE19491_split_gene_matrix.txt",
+      "size_bytes": 95729503,
+      "sha256": "e331f685f0b033f3a47c942a5d997fe64311c8fc92ccdda5e4a712c6ce339ebc"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/external/TB_revision_external_files_20260707/GSE29536_pheno.txt",
+      "archive_path": "data/extracted/external/TB_revision_external_files_20260707/GSE29536_pheno.txt",
+      "size_bytes": 2091,
+      "sha256": "b1b20f577a428b2c9eebbb0ddcf014773250f251ba0e668344151d00d0f71752"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/external/TB_revision_external_files_20260707/GSE29536_split_gene_matrix.txt",
+      "archive_path": "data/extracted/external/TB_revision_external_files_20260707/GSE29536_split_gene_matrix.txt",
+      "size_bytes": 67519820,
+      "sha256": "e012bb8945ef67255b74cba4b6782288400fa8671be9bc7f4795b3d6315df36f"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/external/TB_revision_external_files_20260707/GSE37250_pheno.txt",
+      "archive_path": "data/extracted/external/TB_revision_external_files_20260707/GSE37250_pheno.txt",
+      "size_bytes": 9048,
+      "sha256": "c07ef47f5ee3c1a0e061465906e78cce8b7e8ca7d9fe3ceec6cad923735fec15"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/external/TB_revision_external_files_20260707/GSE37250_split_gene_matrix.txt",
+      "archive_path": "data/extracted/external/TB_revision_external_files_20260707/GSE37250_split_gene_matrix.txt",
+      "size_bytes": 111685337,
+      "sha256": "f584d9dd8a0d32306604232444fe4d6938b3392d75b1b57f45ddcf3ce08afbd2"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "data/extracted/external/TB_revision_external_files_20260707/pheno_BCG.txt",
+      "archive_path": "data/extracted/external/TB_revision_external_files_20260707/pheno_BCG.txt",
+      "size_bytes": 1905,
+      "sha256": "d0bcd1f42dfc875a035daa2a1118e4da942aac445c9c7a1a36c5e51743318edc"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/BCG_GSE19491_TB_3gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/BCG_GSE19491_TB_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 3737,
+      "sha256": "1a36a8e39e54ec14db6e64af117d34cc80b4258c2486587b288d20111d3a528d"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/BCG_GSE19491_TB_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/BCG_GSE19491_TB_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 3876,
+      "sha256": "d9dbdec381a8647b1376539d6a6e29e6c1d67f0eabd05f7975e5e63dea72b3a3"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/BCG_GSE19491_TB_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/BCG_GSE19491_TB_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 3717,
+      "sha256": "5f13e16b9b969a2de1cb706ef8b45bab9e1bf27b5f7c1e284e0c9f04ef98a9f3"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/BCG_GSE19491_TB_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/BCG_GSE19491_TB_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 4150,
+      "sha256": "40971b2aa3e02be25aff53e3f40d78e5e65b30782f810332308a4ce42e816b32"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/BCG_GSE29536_TB_3gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/BCG_GSE29536_TB_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 276,
+      "sha256": "76de00d31d3066c50b5eecbaa66463d9f465d2c00eb602edfc024599dd88a231"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/BCG_GSE29536_TB_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/BCG_GSE29536_TB_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 384,
+      "sha256": "3ef417119fca9cbed138dccbaa54a99a1576dfcc344922560e744464313fb8fd"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/BCG_GSE29536_TB_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/BCG_GSE29536_TB_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 276,
+      "sha256": "76de00d31d3066c50b5eecbaa66463d9f465d2c00eb602edfc024599dd88a231"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/BCG_GSE29536_TB_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/BCG_GSE29536_TB_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 389,
+      "sha256": "f2f1d99b2614769501d498454649bd097c600c78088ca4ba38feeac7837f49cf"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/external_locked_signature_roc_auc_ci.csv",
+      "archive_path": "results/reference/external_locked_signature_roc_auc_ci.csv",
+      "size_bytes": 1184,
+      "sha256": "edcaf58aa67ef173f28452132102d94a43c2c41c59b21764bc094503c82c4c70"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/GSE40553_0.5m_paired_scores.csv",
+      "archive_path": "results/reference/GSE40553_0.5m_paired_scores.csv",
+      "size_bytes": 756,
+      "sha256": "3ec436a1bd950408a39bf7012be136c622772164f08be202333584d5d81d046e"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/GSE40553_12m_paired_scores.csv",
+      "archive_path": "results/reference/GSE40553_12m_paired_scores.csv",
+      "size_bytes": 898,
+      "sha256": "8d797d3a22a41a908f11a1b16468dc83c1ed24993a28299bb8ae80656bca39e5"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/GSE40553_2m_paired_scores.csv",
+      "archive_path": "results/reference/GSE40553_2m_paired_scores.csv",
+      "size_bytes": 744,
+      "sha256": "167b2611d9f484b53c57a0093075d0e43a006508fcb3115a22aafeee7f38eaf2"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/GSE40553_6m_paired_scores.csv",
+      "archive_path": "results/reference/GSE40553_6m_paired_scores.csv",
+      "size_bytes": 761,
+      "sha256": "a805374c44960b8498c19d3061557b7ee160c75403b5d07893667e1940d66645"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/GSE40553_TB_3gene_treatment_sample_scores.csv",
+      "archive_path": "results/reference/GSE40553_TB_3gene_treatment_sample_scores.csv",
+      "size_bytes": 17388,
+      "sha256": "442df4d5cd10035e8b6ae8db199902f775f1e964b691bb420414909983ae902a"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/GSE62147_6m_paired_scores.csv",
+      "archive_path": "results/reference/GSE62147_6m_paired_scores.csv",
+      "size_bytes": 801,
+      "sha256": "48f0836ba273602651225aa78a86678848e08a699753f64921091334af7a175e"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/GSE62147_TB_3gene_treatment_sample_scores.csv",
+      "archive_path": "results/reference/GSE62147_TB_3gene_treatment_sample_scores.csv",
+      "size_bytes": 2779,
+      "sha256": "5cf6196d3f0b7f31d371cb8b01913cb4a21c885ef09e983646023fdf2ebfc1ed"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/locked_signature_roc_auc_ci.csv",
+      "archive_path": "results/reference/locked_signature_roc_auc_ci.csv",
+      "size_bytes": 692,
+      "sha256": "428b914d606df4e2a5c68d0e5d7fbc410683480b6e6d30d38f7c5e164ca0a3d2"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 10072,
+      "sha256": "bb9957b8a2d52e2be75beb279cf42da2c1db7ea7fa50432fcf5aba934b51c6b3"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 10668,
+      "sha256": "4b231baf260493d218666861451d9b55a2a915c7292f24e47cb1162b10cff50f"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/OtherDisease_GSE144127_TB_3gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/OtherDisease_GSE144127_TB_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 10394,
+      "sha256": "b6d1bba5fb7aeef2615764504ba4ab52b8c9e5bfc6da113cbd219d23389313ac"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/OtherDisease_GSE144127_TB_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/OtherDisease_GSE144127_TB_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 17267,
+      "sha256": "8f94d98898e41bb89435f388ab518f1c70eeb1c2d82c398b1f9d4b0cbd21f05e"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/OtherDisease_GSE144127_TB_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/OtherDisease_GSE144127_TB_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 10350,
+      "sha256": "4b40e779e27f55eb842570b46d87d698acc3172bf06d5251fc9a9c980ba94a3b"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/OtherDisease_GSE144127_TB_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/OtherDisease_GSE144127_TB_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 17608,
+      "sha256": "9a24db10c167e484a678c20e9285290822c22c0e6b3191d62a4fb6e240b73e56"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/OtherDisease_GSE37250_TB_3gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/OtherDisease_GSE37250_TB_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 6985,
+      "sha256": "9ff48e36dd8fceb77a37ff0f2363e3b465f79ff87b8dac24d31c3e22589f748a"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/OtherDisease_GSE37250_TB_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/OtherDisease_GSE37250_TB_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 6103,
+      "sha256": "6f1e071af50c7e774318a584c1854703546d031e6a937ffa7c3d0d9d071fc8bd"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/OtherDisease_GSE37250_TB_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/OtherDisease_GSE37250_TB_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 6989,
+      "sha256": "56477fa607c90cff04bb3f5b39c01df8a8adb0616bf064404b3ce69dd2fcf538"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/OtherDisease_GSE37250_TB_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/OtherDisease_GSE37250_TB_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 6570,
+      "sha256": "69940d68294e069b5a9a442a812bcbd7763afdf359204399d5dc0d86ca53c313"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/TB_vs_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/TB_vs_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 16546,
+      "sha256": "d6ff7cb44e874134aa35403900b7c6b14fa0097e44131987d1f9ecd502b55b16"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 17327,
+      "sha256": "a530ca263daf1764990b5a6e562ded4181c196e718fa26601e358afb745eeddb"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/TB_vs_Control_3gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/TB_vs_Control_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 16745,
+      "sha256": "bb2264b415430838de1894d8c85c9ec89d1e433c7e1becf9b7e216976c06fe20"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 17337,
+      "sha256": "e4c4fcbf6bf55ffa3d16d1dce91a2e65b559ba213ce4796acca25aef2c143aa3"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 19866,
+      "sha256": "fdc6c0fb4e74d0e0c29eaa64eb47eca16bc3e49e2a1e8e69657d1d0f699f797e"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 21013,
+      "sha256": "989d7219cb8087407f0bffdb91389c32fb30182dba5b9bf95ed7162d31e73fc5"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+      "archive_path": "results/reference/TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 20359,
+      "sha256": "191bd31940c5b7fa06a87b3ec78e732a2e07bb612f0183a4b7b9093db4ea1d50"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "results/reference/TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 20906,
+      "sha256": "9678f7f3ba11c1b41c24498a45054723d89f62db824906bc877ee897a4c4da39"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/treatment_paired_exact_wilcoxon_results.csv",
+      "archive_path": "results/reference/treatment_paired_exact_wilcoxon_results.csv",
+      "size_bytes": 859,
+      "sha256": "2772b1f42a1e4d0e36e6fd8e5ed320e3a5adfb79b44761c99536e0db294ab87a"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "results/reference/treatment_paired_wilcoxon_3gene_score.csv",
+      "archive_path": "results/reference/treatment_paired_wilcoxon_3gene_score.csv",
+      "size_bytes": 748,
+      "sha256": "3ef96b4a5311138417fc8cf3cb484df7fc2635bd3e00146ad23ff547440a0191"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "tables/Supplementary_Table_S1_dataset_assignment_metadata.xlsx",
+      "archive_path": "tables/historical/Supplementary_Table_S1_dataset_assignment_metadata.xlsx",
+      "size_bytes": 12002,
+      "sha256": "d55c1f6e8e2c3c7ca7ebe875744dfebd660272256d7c478c92e172ac56b1fee6"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "tables/Supplementary_Table_S2_ROC_AUC_95CI.xlsx",
+      "archive_path": "tables/historical/Supplementary_Table_S2_ROC_AUC_95CI.xlsx",
+      "size_bytes": 6781,
+      "sha256": "92a940f5b4d40314ebecec35e3429fa3cb06040e1c682ce2e97d43afa587967d"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "tables/Supplementary_Table_S3_treatment_paired_analysis.xlsx",
+      "archive_path": "tables/historical/Supplementary_Table_S3_treatment_paired_analysis.xlsx",
+      "size_bytes": 16377,
+      "sha256": "dad377288bb2a3a95ff654cc5e24a37522213bf510ee68118e36df5b66bf6aa1"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "metadata/fixed_signature_genes.csv",
+      "archive_path": "metadata/fixed_signature_genes.csv",
+      "size_bytes": 893,
+      "sha256": "41363e705b065a70ad11f635935e68b73f267ceb6224ce503feec2991cbd9cca"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/Fig 1.tif",
+      "archive_path": "figures/Fig_01/Fig 1.tif",
+      "size_bytes": 82029852,
+      "sha256": "d535d2d3e9ce6cab5c621db671fb245d3f4e5149637e79d86c9052a55b31e1c2"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/Fig 2.tif",
+      "archive_path": "figures/Fig_02/Fig 2.tif",
+      "size_bytes": 80973288,
+      "sha256": "995800ad7172662df2877419310da157bf07b9a95134d4009cf2120df5d8045b"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/Fig 3.tif",
+      "archive_path": "figures/Fig_03/Fig 3.tif",
+      "size_bytes": 80948772,
+      "sha256": "02b639ae60d74b590806ca3e0ebaedb1f65d737809b44337d9eb01b61565a5de"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/Fig 4.tif",
+      "archive_path": "figures/Fig_04/Fig 4.tif",
+      "size_bytes": 80564724,
+      "sha256": "734d6d519514c667469f7dd72e968b69ba8142a2b1f4f63abcd459beb9b265d2"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/Fig 5.tif",
+      "archive_path": "figures/Fig_05/Fig 5.tif",
+      "size_bytes": 80513620,
+      "sha256": "e6cd5062d4a6515ee6c47d68f3df9256ddc909a30a1566ae46a0c3c663e63e28"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/Fig 6.tif",
+      "archive_path": "figures/Fig_06/Fig 6.tif",
+      "size_bytes": 83026016,
+      "sha256": "46a748824fe5cb4443d6952a83ef66f816b652daaa8d847a5347748a2b480e78"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/Fig 7.tif",
+      "archive_path": "figures/Fig_07/Fig 7.tif",
+      "size_bytes": 80579940,
+      "sha256": "2c3d0c5df4b738620d66e7254d1d7ddc76a5e33d7c04c395542cb10abd33aed1"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/Fig 8.tiff",
+      "archive_path": "figures/Fig_08/Fig 8.tiff",
+      "size_bytes": 431942,
+      "sha256": "44f481a2c0219068cf0956d010a386233cc8f0bcfe26a9f9860e54b2170bb877"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/S1 Fig.tiff",
+      "archive_path": "figures/S1/S1 Fig.tiff",
+      "size_bytes": 1433294,
+      "sha256": "84add040747aae7ec31a25cbdbf0e8c6c97dd438e8b1c877607feb50f0765e3d"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "figures/supplied/S2 Fig.tif",
+      "archive_path": "figures/S2/S2 Fig.tif",
+      "size_bytes": 80350412,
+      "sha256": "c4242bc9d04a5f3337f472e7afa4f410f33c5b57816f9935877fa501b1696844"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "scripts/fixed_scores_exact.py",
+      "archive_path": "code/checked/fixed_scores_exact.py",
+      "size_bytes": 11712,
+      "sha256": "d07d1daad65bc7e41ce9cb3763b0ddbe500efdfd53cf95f6b1ea27636a2886a9"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "scripts/fixed_scores_normal_approx.py",
+      "archive_path": "code/checked/fixed_scores_normal_approx.py",
+      "size_bytes": 10603,
+      "sha256": "77c91922039c2a51867e7daa7e9e645a3c3a6c29e6ae0b32bcb8d8709d98b1b7"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "scripts/pca_before_after.py",
+      "archive_path": "code/checked/pca_before_after.py",
+      "size_bytes": 6258,
+      "sha256": "5f9b254221bdc48227672ddc6bfa12b96b97cc489f220940e1c8b96efb8e3fd4"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "requirements.txt",
+      "archive_path": "code/requirements-checked.txt",
+      "size_bytes": 134,
+      "sha256": "575b372714a18e8bcab0e047910513894e263319f9d8228167083430f80c46f6"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "reference_only/features/FFS.py",
+      "archive_path": "code/historical/reference_subset/features/FFS.py",
+      "size_bytes": 6272,
+      "sha256": "81b2b3e33205747f5bf94846e756a0d3bf2bd9d24baeaf66d9015046d7067207"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "reference_only/features/FFS_cv5.py",
+      "archive_path": "code/historical/reference_subset/features/FFS_cv5.py",
+      "size_bytes": 7956,
+      "sha256": "23d96a0b25778da813bdd1dddbf9b2774a48d10366b89130b46d80792922ce4c"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "reference_only/figures/build_combined_figure1.py",
+      "archive_path": "code/historical/reference_subset/figures/build_combined_figure1.py",
+      "size_bytes": 5793,
+      "sha256": "17f0e59846e3b9fad725fa639e37e7d046f6a57d0758d9c9350594dddc58367d"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "reference_only/figures/build_main_figures.py",
+      "archive_path": "code/historical/reference_subset/figures/build_main_figures.py",
+      "size_bytes": 9058,
+      "sha256": "52d7493f1759cf16b7a4d5624f6583936ff5642f95aab9f897509333a5773a72"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "reference_only/figures/build_supplementary_figures_and_exact_statistics.py",
+      "archive_path": "code/historical/reference_subset/figures/build_supplementary_figures_and_exact_statistics.py",
+      "size_bytes": 17411,
+      "sha256": "fd87a5e1ae4f45f25ece2a874d21e6f1b9c4d1e379e0bb8d008a82e13724f4a0"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "reference_only/figures/plot_2group_gene.py",
+      "archive_path": "code/historical/reference_subset/figures/plot_2group_gene.py",
+      "size_bytes": 4583,
+      "sha256": "d38daf9cab01b755b9465b5e5c5d5d7d5f50ec36ce82d99b40c9a852d059c11d"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "reference_only/ORIGINAL_REPOSITORY_LICENSE",
+      "archive_path": "code/historical/reference_subset/ORIGINAL_REPOSITORY_LICENSE",
+      "size_bytes": 1068,
+      "sha256": "9f1abe28a25b5f6f95c58a81a647de3fa72ff6388d228c59bddd079255709989"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "reference_only/preprocessing/merge.R",
+      "archive_path": "code/historical/reference_subset/preprocessing/merge.R",
+      "size_bytes": 6656,
+      "sha256": "916b1d42a00e312ed75e45286d34790d2ba2a738dd9f7cc651e19cfbfabe0baf"
+    },
+    {
+      "source_collection": "code_subset",
+      "source_relative_path": "reference_only/screening/diff_wilcox.py",
+      "archive_path": "code/historical/reference_subset/screening/diff_wilcox.py",
+      "size_bytes": 5838,
+      "sha256": "d1f0dee8cfa2f638d3b63e10525f58240facee9d8d9071ed68825c3318fb32e0"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/2.get-geodata/new_data/GSE62147/tt.sh",
+      "archive_path": "code/historical/extracted_scripts/analysis/2.get-geodata/new_data/GSE62147/tt.sh",
+      "size_bytes": 533,
+      "sha256": "d4e6ad1d5f3febdc128eff3cc64d29aba78d016c8fa6444f6a0330157e896bdf"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/3gene/3gene_plot_roc_auc.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/3gene/3gene_plot_roc_auc.py",
+      "size_bytes": 2869,
+      "sha256": "b6cb67b501488b1188051a139201e6074cb2e9d95e566abf6fab8310936d1775"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/3gene/Iter_3gene_plot_roc_auc.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/3gene/Iter_3gene_plot_roc_auc.py",
+      "size_bytes": 5146,
+      "sha256": "cb11bce1ee9af7832b5ac47bdc69a0363fa809783fb8286ba03c980aad04ed07"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/3gene/summary_auc.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/3gene/summary_auc.py",
+      "size_bytes": 2866,
+      "sha256": "8562552f11fb8860d8f614cc88d425aae779facc4930b87eaf6e04597f2c283e"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/FFS.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/FFS.py",
+      "size_bytes": 6272,
+      "sha256": "81b2b3e33205747f5bf94846e756a0d3bf2bd9d24baeaf66d9015046d7067207"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/ffs.sh",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/ffs.sh",
+      "size_bytes": 262,
+      "sha256": "3bebe9e5d60ee8d9e9d7dde661db05d46f17630872f4b8448d9822dcb4410074"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/ffs.tb_control.sh",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/ffs.tb_control.sh",
+      "size_bytes": 233,
+      "sha256": "9b8d96cd121ac28bf6230454988443927f8a738d64dbbbc08ad9d47f23e1623d"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/FFS_cv5.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/FFS_cv5.py",
+      "size_bytes": 7956,
+      "sha256": "23d96a0b25778da813bdd1dddbf9b2774a48d10366b89130b46d80792922ce4c"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/LTBI_14genes/LTBI_14gene_roc.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/LTBI_14genes/LTBI_14gene_roc.py",
+      "size_bytes": 4971,
+      "sha256": "3d9097802e3e1bd2c1e2e0a520bc051ee01a52b5a3fa4e82d43eb77b8de32a06"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_2group_gene.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_2group_gene.py",
+      "size_bytes": 4583,
+      "sha256": "d38daf9cab01b755b9465b5e5c5d5d7d5f50ec36ce82d99b40c9a852d059c11d"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_3group_gene.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_3group_gene.py",
+      "size_bytes": 4754,
+      "sha256": "9ef05d03c2817c6d61e417c7dbeeaa2b63a2874f95b3f0e8433bbf10c0a504c6"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_expression.sh",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_expression.sh",
+      "size_bytes": 148,
+      "sha256": "48fb07f9a6eb9e3380805efbb40c2ad17c12f1f5065b674d272209598b4aa05e"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_roc_auc.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_roc_auc.py",
+      "size_bytes": 1634,
+      "sha256": "26477ea31b620e31180d139f8704e8229a47a25d361d8b33528822c1a613236a"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/pre_gene/plot_expression.sh",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/pre_gene/plot_expression.sh",
+      "size_bytes": 160,
+      "sha256": "bff887f729c9bae20a1c168b8855d7bad609cbaebd2850bf3735c74ec24f4284"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/pre_model/risk6.R",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/pre_model/risk6.R",
+      "size_bytes": 4342,
+      "sha256": "6d4356d394658f97721abaa446bc11eae4807989fc59c2e35050f92a2944676c"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/risk6_roc.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/risk6_roc.py",
+      "size_bytes": 1634,
+      "sha256": "26477ea31b620e31180d139f8704e8229a47a25d361d8b33528822c1a613236a"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/RISK6Gene_ScoreTable/risk6_score.sh",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/RISK6Gene_ScoreTable/risk6_score.sh",
+      "size_bytes": 129,
+      "sha256": "021fb4c46df11ec7eb41ca8e52afe123344145c23738202bf01496bf9e80c008"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/RISK6Gene_ScoreTable/Risk6_score_roc.py",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/RISK6Gene_ScoreTable/Risk6_score_roc.py",
+      "size_bytes": 5227,
+      "sha256": "60b4b9296debb1374da357dafdd8498f895eae77e62aab747c78707aed6eadc5"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/run.sh",
+      "archive_path": "code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/run.sh",
+      "size_bytes": 219,
+      "sha256": "7092fe7418d180ee3797b84a0b4f9639bc1402f9980dc32ff702c72453222158"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/core/COCONUT_1.TB.vs.Control/extract_expr.py",
+      "archive_path": "code/historical/extracted_scripts/core/COCONUT_1.TB.vs.Control/extract_expr.py",
+      "size_bytes": 1250,
+      "sha256": "fb76bc58b238ee1fbd5cc136ad3336623e18371d31f591e6251a3b818d0065d8"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/core/COCONUT_1.TB.vs.Control/merge.R",
+      "archive_path": "code/historical/extracted_scripts/core/COCONUT_1.TB.vs.Control/merge.R",
+      "size_bytes": 6656,
+      "sha256": "916b1d42a00e312ed75e45286d34790d2ba2a738dd9f7cc651e19cfbfabe0baf"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/core/COCONUT_1.TB.vs.Control/run.sh",
+      "archive_path": "code/historical/extracted_scripts/core/COCONUT_1.TB.vs.Control/run.sh",
+      "size_bytes": 897,
+      "sha256": "51b67807f219b245d16120f92de4246244d72fdabac346c96631bfbdf4075fcf"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/core/COCONUT_3.LTBI.vs.Control/c.R",
+      "archive_path": "code/historical/extracted_scripts/core/COCONUT_3.LTBI.vs.Control/c.R",
+      "size_bytes": 2593,
+      "sha256": "cadca6bdd516763a090b5a91dd8e696dfbf0afc4d63ba2f39f82c640562bc6de"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/extracted_scripts/core/merge.R",
+      "archive_path": "code/historical/extracted_scripts/core/merge.R",
+      "size_bytes": 6656,
+      "sha256": "916b1d42a00e312ed75e45286d34790d2ba2a738dd9f7cc651e19cfbfabe0baf"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/screening/diff_wilcox.py",
+      "archive_path": "code/historical/screening/diff_wilcox.py",
+      "size_bytes": 5838,
+      "sha256": "d1f0dee8cfa2f638d3b63e10525f58240facee9d8d9071ed68825c3318fb32e0"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/Control_tb_cv5_select.genes",
+      "archive_path": "code/historical/original_ml_code/Control_tb_cv5_select.genes",
+      "size_bytes": 62,
+      "sha256": "0021c9f73c70b1ae51a2d0ac06391240d58e0d6891e45a94436c3ca2cacaaffd"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/Control_tb_cv5_summary.txt",
+      "archive_path": "code/historical/original_ml_code/Control_tb_cv5_summary.txt",
+      "size_bytes": 2620,
+      "sha256": "d2f364da3af2aed833b468ac9596b472e0aa4510caebed22d1b561a44b77a329"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/FFS.py",
+      "archive_path": "code/historical/original_ml_code/FFS.py",
+      "size_bytes": 6272,
+      "sha256": "81b2b3e33205747f5bf94846e756a0d3bf2bd9d24baeaf66d9015046d7067207"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/FFS_cv5.py",
+      "archive_path": "code/historical/original_ml_code/FFS_cv5.py",
+      "size_bytes": 7956,
+      "sha256": "23d96a0b25778da813bdd1dddbf9b2774a48d10366b89130b46d80792922ce4c"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/LTBI_Control_selected.genes",
+      "archive_path": "code/historical/original_ml_code/LTBI_Control_selected.genes",
+      "size_bytes": 60,
+      "sha256": "a112bcff5e94746cc64ed946a7f903bceb620cc0484ba58febfe4642520f5e8a"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/LTBI_Control_summary.txt",
+      "archive_path": "code/historical/original_ml_code/LTBI_Control_summary.txt",
+      "size_bytes": 449,
+      "sha256": "d5f16ebab2c03cd604f9165a4ad7f0a9defde58b928c2004eff22bceb2009dbf"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/TB_Control_selected.genes",
+      "archive_path": "code/historical/original_ml_code/TB_Control_selected.genes",
+      "size_bytes": 60,
+      "sha256": "4d330d968d1a40659595f0346dc5046d68a348c381e2d89d7d0c117b0c7abff2"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/TB_Control_summary.txt",
+      "archive_path": "code/historical/original_ml_code/TB_Control_summary.txt",
+      "size_bytes": 451,
+      "sha256": "e402249bdfe6643b9264e58466e3d74b8374ff70c2af790f60b35affa0eed4ee"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/TB_LTBI_selected.genes",
+      "archive_path": "code/historical/original_ml_code/TB_LTBI_selected.genes",
+      "size_bytes": 68,
+      "sha256": "f7fe1dd1342090cda660972e97e3ed7100ff7f90fec0d1fff58d897c96f51ecf"
+    },
+    {
+      "source_collection": "publication_package",
+      "source_relative_path": "archive/repository_20260723/scripts/original_ml_code/TB_LTBI_summary.txt",
+      "archive_path": "code/historical/original_ml_code/TB_LTBI_summary.txt",
+      "size_bytes": 441,
+      "sha256": "31c39671e94e7d99bbfe61552ff5225790434bb945380e90c9325a028410d6b6"
+    },
+    {
+      "source_collection": "merged_review",
+      "source_relative_path": "review/legacy_training_logs/LTBI_Control_summary.txt",
+      "archive_path": "code/historical/legacy_training_logs/LTBI_Control_summary.txt",
+      "size_bytes": 449,
+      "sha256": "d5f16ebab2c03cd604f9165a4ad7f0a9defde58b928c2004eff22bceb2009dbf"
+    },
+    {
+      "source_collection": "merged_review",
+      "source_relative_path": "review/legacy_training_logs/TB_Control_BCG_summary.txt",
+      "archive_path": "code/historical/legacy_training_logs/TB_Control_BCG_summary.txt",
+      "size_bytes": 663,
+      "sha256": "cfe98c0128a8ae02ed03f78b39ea875c9db7a5f689fc54fe27f41919b7c3c2d9"
+    },
+    {
+      "source_collection": "merged_review",
+      "source_relative_path": "review/legacy_training_logs/TB_Control_summary.txt",
+      "archive_path": "code/historical/legacy_training_logs/TB_Control_summary.txt",
+      "size_bytes": 451,
+      "sha256": "e402249bdfe6643b9264e58466e3d74b8374ff70c2af790f60b35affa0eed4ee"
+    },
+    {
+      "source_collection": "merged_review",
+      "source_relative_path": "review/legacy_training_logs/TB_LTBI_summary.txt",
+      "archive_path": "code/historical/legacy_training_logs/TB_LTBI_summary.txt",
+      "size_bytes": 441,
+      "sha256": "31c39671e94e7d99bbfe61552ff5225790434bb945380e90c9325a028410d6b6"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "comparison_report.json",
+      "archive_path": "verification/fixed_scores_20261207/comparison_report.json",
+      "size_bytes": 5938,
+      "sha256": "5fa2290c864ebce8c379caa842db8f69637d273cfbb1f67b661ac6ef9c26b366"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "console.log",
+      "archive_path": "verification/fixed_scores_20261207/console.log",
+      "size_bytes": 8663,
+      "sha256": "3d2573ad7c1f852c2d91a31bd269f685633b4db9176e3bb7d2ad67e08f207477"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "environment.json",
+      "archive_path": "verification/fixed_scores_20261207/environment.json",
+      "size_bytes": 425,
+      "sha256": "fef1867572e7748c09d0bbab97f002d9fe05ccad613ee25c3bb34d765c443d85"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "expected_inputs.json",
+      "archive_path": "verification/fixed_scores_20261207/expected_inputs.json",
+      "size_bytes": 9448,
+      "sha256": "cd2b9a5e7a1727dde3662edcf9bc77598342ec98634932d615135821ba7e4d18"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "input_checks.json",
+      "archive_path": "verification/fixed_scores_20261207/input_checks.json",
+      "size_bytes": 15172,
+      "sha256": "8d5683f0e10fefd98cd5d2ca6924e6f46295418a6238686d56f29ba401c36c2b"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "launch_server.sh",
+      "archive_path": "verification/fixed_scores_20261207/launch_server.sh",
+      "size_bytes": 469,
+      "sha256": "c530f40f99876ac5d4aae8384921b74d6469bb037059b3a48dedb62f8e2c7493"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "logs/exact.log",
+      "archive_path": "verification/fixed_scores_20261207/logs/exact.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "logs/normal_approx.log",
+      "archive_path": "verification/fixed_scores_20261207/logs/normal_approx.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "logs/pca.log",
+      "archive_path": "verification/fixed_scores_20261207/logs/pca.log",
+      "size_bytes": 446,
+      "sha256": "d15e046b4222b856d235bd4c8c16ce80f1f6e665adab98be8eee3889dd1ac389"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "newline_comparison.json",
+      "archive_path": "verification/fixed_scores_20261207/newline_comparison.json",
+      "size_bytes": 3877,
+      "sha256": "6adaa5febb541d8b353d832d4367e07ac3a57d48b857513a218703c9dbcb86b4"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/GSE40553_TB_3gene_treatment_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/GSE40553_TB_3gene_treatment_sample_scores.csv",
+      "size_bytes": 17221,
+      "sha256": "e1b1bec1e579a3b2aec9c63b6925758f56cfdc4500209e3aff568dbaca574220"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/GSE62147_TB_3gene_treatment_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/GSE62147_TB_3gene_treatment_sample_scores.csv",
+      "size_bytes": 2726,
+      "sha256": "ee7b5f7fd5ccf4494e8d4c7f8eb12bb9c7c8fbfc58f46b62806daff4ca89ffe2"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/locked_signature_roc_auc_ci.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/locked_signature_roc_auc_ci.csv",
+      "size_bytes": 686,
+      "sha256": "66aef0a68622f63db5432f72bc32b26f5cef0e7b71c60fc4c3b24119c4e009b1"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 9793,
+      "sha256": "4b6932897ccc650aeaf9c8de5932898643f9d3cb9bb766c88ff50614444b25a1"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 10390,
+      "sha256": "739e4e20b4f4f97d651139dd36856fc8e4c5ddd5f7448dc1af0a4584feabc329"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/TB_vs_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/TB_vs_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 16088,
+      "sha256": "b3844a4016dd9b8a5dbc32c167539799f5e1fdae484291227de837c34f9df25a"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 16870,
+      "sha256": "d0ddd475764e979af5eab8e0723b644f87b2ea99688ba9bb24a569cb6a7aea38"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/TB_vs_Control_3gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/TB_vs_Control_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 16287,
+      "sha256": "a97b77ce2f26d14e73af77901214f268f695d34f936fb2abe9a17cff8cb6c41c"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 16880,
+      "sha256": "ff2a1486efe32e06672493238c142be5d092d5bed37e69d40f7ed2240444e50e"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 19282,
+      "sha256": "7ad9e043de4b59ecd0182e55453230f0bd029e9b40ffaa61123119fdf63e65c9"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 20430,
+      "sha256": "a12006b3b33b58286c490c63c5626666f4d435db9895ab4f07ba300e6474d9f7"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 19775,
+      "sha256": "868a7e95fd02ff56ca103614d4bf63538c87df6c5e77f736f30de32008a52854"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 20323,
+      "sha256": "74aac41c6e6787ea053d7c9ead7082506728891e11dd96e0a366725e5ba98a52"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/exact/treatment_paired_wilcoxon_3gene_score.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/exact/treatment_paired_wilcoxon_3gene_score.csv",
+      "size_bytes": 742,
+      "sha256": "1650fa7ccab9891fd36b21100d2b221df56474d041dce61b680d662c9930a48c"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/GSE40553_TB_3gene_treatment_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/GSE40553_TB_3gene_treatment_sample_scores.csv",
+      "size_bytes": 17221,
+      "sha256": "e1b1bec1e579a3b2aec9c63b6925758f56cfdc4500209e3aff568dbaca574220"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/GSE62147_TB_3gene_treatment_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/GSE62147_TB_3gene_treatment_sample_scores.csv",
+      "size_bytes": 2726,
+      "sha256": "ee7b5f7fd5ccf4494e8d4c7f8eb12bb9c7c8fbfc58f46b62806daff4ca89ffe2"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/locked_signature_roc_auc_ci.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/locked_signature_roc_auc_ci.csv",
+      "size_bytes": 686,
+      "sha256": "66aef0a68622f63db5432f72bc32b26f5cef0e7b71c60fc4c3b24119c4e009b1"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 9793,
+      "sha256": "4b6932897ccc650aeaf9c8de5932898643f9d3cb9bb766c88ff50614444b25a1"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 10390,
+      "sha256": "739e4e20b4f4f97d651139dd36856fc8e4c5ddd5f7448dc1af0a4584feabc329"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/TB_vs_Control_10gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/TB_vs_Control_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 16088,
+      "sha256": "b3844a4016dd9b8a5dbc32c167539799f5e1fdae484291227de837c34f9df25a"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 16870,
+      "sha256": "d0ddd475764e979af5eab8e0723b644f87b2ea99688ba9bb24a569cb6a7aea38"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/TB_vs_Control_3gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/TB_vs_Control_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 16287,
+      "sha256": "a97b77ce2f26d14e73af77901214f268f695d34f936fb2abe9a17cff8cb6c41c"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 16880,
+      "sha256": "ff2a1486efe32e06672493238c142be5d092d5bed37e69d40f7ed2240444e50e"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+      "size_bytes": 19282,
+      "sha256": "7ad9e043de4b59ecd0182e55453230f0bd029e9b40ffaa61123119fdf63e65c9"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+      "size_bytes": 20430,
+      "sha256": "a12006b3b33b58286c490c63c5626666f4d435db9895ab4f07ba300e6474d9f7"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+      "size_bytes": 19775,
+      "sha256": "868a7e95fd02ff56ca103614d4bf63538c87df6c5e77f736f30de32008a52854"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+      "size_bytes": 20323,
+      "sha256": "74aac41c6e6787ea053d7c9ead7082506728891e11dd96e0a366725e5ba98a52"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/normal_approx/treatment_paired_wilcoxon_3gene_score.csv",
+      "archive_path": "verification/fixed_scores_20261207/outputs/normal_approx/treatment_paired_wilcoxon_3gene_score.csv",
+      "size_bytes": 613,
+      "sha256": "ce667e72a86fde45c4f1ca627322c9e0c9d7e88b15622091423970f374571324"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "outputs/pca/Supplementary_Figure_S1_PCA_before_after_COCONUT.png",
+      "archive_path": "verification/fixed_scores_20261207/outputs/pca/Supplementary_Figure_S1_PCA_before_after_COCONUT.png",
+      "size_bytes": 1040966,
+      "sha256": "81ec954d050286387afa4bc7d7c4125b792ed45d1cf366697948a047f6985d0a"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "RUN_REPORT.md",
+      "archive_path": "verification/fixed_scores_20261207/RUN_REPORT.md",
+      "size_bytes": 4780,
+      "sha256": "88c0f25654a429da3692f999abe99d980ada6403243bee6ca4c7c8158e32f334"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "run_status.json",
+      "archive_path": "verification/fixed_scores_20261207/run_status.json",
+      "size_bytes": 8662,
+      "sha256": "800b722abcebbaca712b5a3c7abeee3747b12df0fb91e773ea101b2d3ea365b9"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "scripts/fixed_scores_exact.py",
+      "archive_path": "verification/fixed_scores_20261207/scripts/fixed_scores_exact.py",
+      "size_bytes": 11712,
+      "sha256": "d07d1daad65bc7e41ce9cb3763b0ddbe500efdfd53cf95f6b1ea27636a2886a9"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "scripts/fixed_scores_normal_approx.py",
+      "archive_path": "verification/fixed_scores_20261207/scripts/fixed_scores_normal_approx.py",
+      "size_bytes": 10603,
+      "sha256": "77c91922039c2a51867e7daa7e9e645a3c3a6c29e6ae0b32bcb8d8709d98b1b7"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "scripts/pca_before_after.py",
+      "archive_path": "verification/fixed_scores_20261207/scripts/pca_before_after.py",
+      "size_bytes": 6258,
+      "sha256": "5f9b254221bdc48227672ddc6bfa12b96b97cc489f220940e1c8b96efb8e3fd4"
+    },
+    {
+      "source_collection": "fixed_score_run",
+      "source_relative_path": "server_run.py",
+      "archive_path": "verification/fixed_scores_20261207/server_run.py",
+      "size_bytes": 5143,
+      "sha256": "fffe1b7418d47dacfad3ab19d605fa7448a7dd01adb5e045f64a2095b6cd3c78"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "collect_fig_audit.py",
+      "archive_path": "verification/fig6_fig8_20261207/collect_fig_audit.py",
+      "size_bytes": 1954,
+      "sha256": "fc4891eb3256e64d61c31f176ba147980f90f0d5f920921bcea4aa3e8c8d057d"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "collection_status.json",
+      "archive_path": "verification/fig6_fig8_20261207/collection_status.json",
+      "size_bytes": 379,
+      "sha256": "bdf652ad6c5ac7c0f123f88764a8ece0e9e3b37760ea97004d07345889e2f01a"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "fig6_risk6_auc_comparison.csv",
+      "archive_path": "verification/fig6_fig8_20261207/fig6_risk6_auc_comparison.csv",
+      "size_bytes": 339,
+      "sha256": "976c7dc2dba83b7283075b9cf238c7291eb4f6a92c94df4c2ffb6b97721b6901"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "FINDINGS.md",
+      "archive_path": "verification/fig6_fig8_20261207/FINDINGS.md",
+      "size_bytes": 10436,
+      "sha256": "2e9d92bd58c1a0cddf94158eff6288469fa59af8543e8d674409505723cb2c17"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "package_manifest.json",
+      "archive_path": "verification/fig6_fig8_20261207/package_manifest.json",
+      "size_bytes": 4459,
+      "sha256": "03566fbdf90df8c77a9222085785656a8e95693081dd8f745119c7d18bf488e5"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/audit_console.log",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/audit_console.log",
+      "size_bytes": 910,
+      "sha256": "4ba8da7a16234d60d3ae1e79a67f931d0cbb0bf36ce480fa24da45bf79402a9a"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/audit_fig6_fig8.py",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/audit_fig6_fig8.py",
+      "size_bytes": 7323,
+      "sha256": "b5ef3c05343b4aa6153d910c4677a829e6b5d108363a38436a1c649624c99568"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/audit_status.json",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/audit_status.json",
+      "size_bytes": 201,
+      "sha256": "e71850d04ca2eca6b261de333d0e214678bc8c9322760e5c1bb572f6b2f0a992"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/fig8_CD274_samples.csv",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/fig8_CD274_samples.csv",
+      "size_bytes": 37989,
+      "sha256": "6ee73f1a498d52fdff690ec83061cc9c5179a815488fd166a5eb8aded17d2c77"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/fig8_test_comparison.csv",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/fig8_test_comparison.csv",
+      "size_bytes": 1600,
+      "sha256": "74ebaec1df8357592bb3976a2e83d163b7f2d5525b1e6498fc9c0a679c51ffef"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/launch_fig_audit.sh",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/launch_fig_audit.sh",
+      "size_bytes": 319,
+      "sha256": "09e5d93713665c134ce7a353f6536efcf1ad56c973f8e466d617d2aa0a76275c"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/risk6_function_details.json",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/risk6_function_details.json",
+      "size_bytes": 1352,
+      "sha256": "342a51b39849de932d976a402a96b76af5527c25ae215625c39b6def5d8f5335"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/risk6_source_function.py",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/risk6_source_function.py",
+      "size_bytes": 2220,
+      "sha256": "283ebc69d84e4ba8b3a458a503df08a2ec8b422d427525d91d1c70356cd3db71"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/risk6_TB_Control_scores.csv",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/risk6_TB_Control_scores.csv",
+      "size_bytes": 16540,
+      "sha256": "8356b5558a8a90f744da29f3fdfe3ccf103b525d9eed34b8217c5497bf71a792"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_run/risk6_TB_LTBI_scores.csv",
+      "archive_path": "verification/fig6_fig8_20261207/server_run/risk6_TB_LTBI_scores.csv",
+      "size_bytes": 20287,
+      "sha256": "7cef9f93b060354cd5331384da5ef28db599933133e2d331d905855f3caab73d"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "server_source_manifest.json",
+      "archive_path": "verification/fig6_fig8_20261207/server_source_manifest.json",
+      "size_bytes": 6772,
+      "sha256": "b0a324118538185011d8cd37d0da83ec69df193ae3be53ac8409ba6127472de7"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "source_evidence/Control_TB_plot_import.txt",
+      "archive_path": "verification/fig6_fig8_20261207/source_evidence/Control_TB_plot_import.txt",
+      "size_bytes": 644,
+      "sha256": "f6164ea11b2a261020b05123a482f8c88cbe014dbd396634068f5a4f97e40d3a"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "source_evidence/plot_2group_gene.py",
+      "archive_path": "verification/fig6_fig8_20261207/source_evidence/plot_2group_gene.py",
+      "size_bytes": 4583,
+      "sha256": "d38daf9cab01b755b9465b5e5c5d5d7d5f50ec36ce82d99b40c9a852d059c11d"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "source_evidence/pre_model/risk6.R",
+      "archive_path": "verification/fig6_fig8_20261207/source_evidence/pre_model/risk6.R",
+      "size_bytes": 4342,
+      "sha256": "6d4356d394658f97721abaa446bc11eae4807989fc59c2e35050f92a2944676c"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "source_evidence/risk6_roc.py",
+      "archive_path": "verification/fig6_fig8_20261207/source_evidence/risk6_roc.py",
+      "size_bytes": 1634,
+      "sha256": "26477ea31b620e31180d139f8704e8229a47a25d361d8b33528822c1a613236a"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "source_evidence/RISK6Gene_ScoreTable/risk6_score.sh",
+      "archive_path": "verification/fig6_fig8_20261207/source_evidence/RISK6Gene_ScoreTable/risk6_score.sh",
+      "size_bytes": 129,
+      "sha256": "021fb4c46df11ec7eb41ca8e52afe123344145c23738202bf01496bf9e80c008"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "source_evidence/RISK6Gene_ScoreTable/Risk6_score_roc.py",
+      "archive_path": "verification/fig6_fig8_20261207/source_evidence/RISK6Gene_ScoreTable/Risk6_score_roc.py",
+      "size_bytes": 5227,
+      "sha256": "60b4b9296debb1374da357dafdd8498f895eae77e62aab747c78707aed6eadc5"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "source_evidence/RISK6Gene_ScoreTable/TB_Control_roc_curve.png",
+      "archive_path": "verification/fig6_fig8_20261207/source_evidence/RISK6Gene_ScoreTable/TB_Control_roc_curve.png",
+      "size_bytes": 34811,
+      "sha256": "ac5710d63d97b7450fcdced5cea71b9d437068d4f897e102761f441dab8d0695"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "source_evidence/RISK6Gene_ScoreTable/TB_LTBI_roc_curve.png",
+      "archive_path": "verification/fig6_fig8_20261207/source_evidence/RISK6Gene_ScoreTable/TB_LTBI_roc_curve.png",
+      "size_bytes": 35842,
+      "sha256": "f0facbb2bb9676a7d1c90a5537a3565741eac4512704ad394369f89fb9396f9c"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "source_evidence/TB_Control_plot/CD274.png",
+      "archive_path": "verification/fig6_fig8_20261207/source_evidence/TB_Control_plot/CD274.png",
+      "size_bytes": 97829,
+      "sha256": "91ca22d7b33237a27dcc5178d4ecc162f9e22430b74733ae302edf016b55d1d9"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "supplied_figure_previews/Fig 6.png",
+      "archive_path": "verification/fig6_fig8_20261207/supplied_figure_previews/Fig 6.png",
+      "size_bytes": 372727,
+      "sha256": "77c57316f52bdd1e26c6f7033dda40aa6e132bc05337567af1f30b720921c857"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "supplied_figure_previews/Fig 8.png",
+      "archive_path": "verification/fig6_fig8_20261207/supplied_figure_previews/Fig 8.png",
+      "size_bytes": 129877,
+      "sha256": "0ebba24bff3cd6bcd97c41510a42031cbb9c8bee1c374524859a0667ec3aab06"
+    },
+    {
+      "source_collection": "figure_audit",
+      "source_relative_path": "transfer_and_source_checks.json",
+      "archive_path": "verification/fig6_fig8_20261207/transfer_and_source_checks.json",
+      "size_bytes": 10613,
+      "sha256": "64bdb37bb4fa95a10a5ec6608d5429996928166fae41e70101efb7b737ca1890"
+    }
+  ],
+  "scope": "Unchanged copies; source aliases avoid adding private workstation paths."
+}

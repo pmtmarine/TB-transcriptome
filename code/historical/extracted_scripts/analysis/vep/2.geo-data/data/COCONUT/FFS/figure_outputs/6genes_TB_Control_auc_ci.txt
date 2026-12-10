@@ -1,0 +1,9 @@
+RISK6 Signature Performance Summary
+====================================
+AUC (mean): 0.88
+AUC (median): 0.88
+95% CI: [0.85 - 0.91]
+Bootstrap iterations: 1000
+Sample size: 416
+Available up genes: ['SERPING1']
+Available down genes: ['TUBGCP6', 'TRMT2A']

@@ -1,0 +1,3 @@
+comparison,input_n,scored_n,n_TB,n_negative,excluded_nonfinite,excluded_TB,excluded_negative,auc,figure_auc,matches_display,available_up,available_down
+TB_Control,456,416,184,232,40,24,16,0.8792634932533733,0.88,True,SERPING1,TUBGCP6;TRMT2A
+TB_LTBI,582,581,239,342,1,1,0,0.779674080598987,0.78,True,GBP2;SERPING1,TUBGCP6;TRMT2A;SDR39U1

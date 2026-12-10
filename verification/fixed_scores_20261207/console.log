@@ -1,0 +1,214 @@
+{
+  "started_utc": "2026-12-07T05:37:45.898174+00:00",
+  "pid": 602011,
+  "state": "completed",
+  "steps": [
+    {
+      "name": "normal_approx",
+      "command": [
+        "/usr/bin/python3",
+        "-u",
+        "/home/qzj/tb_reproduction_20261207_run01/scripts/fixed_scores_normal_approx.py",
+        "--data-root",
+        "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted",
+        "--output-dir",
+        "/home/qzj/tb_reproduction_20261207_run01/outputs/normal_approx"
+      ],
+      "started_utc": "2026-12-07T05:38:25.173531+00:00",
+      "script_sha256": "77c91922039c2a51867e7daa7e9e645a3c3a6c29e6ae0b32bcb8d8709d98b1b7",
+      "pid": 602118,
+      "exit_code": 0,
+      "elapsed_seconds": 131.61913560517132,
+      "finished_utc": "2026-12-07T05:40:36.795083+00:00",
+      "outputs": [
+        {
+          "path": "outputs/normal_approx/GSE40553_TB_3gene_treatment_sample_scores.csv",
+          "bytes": 17221,
+          "sha256": "e1b1bec1e579a3b2aec9c63b6925758f56cfdc4500209e3aff568dbaca574220"
+        },
+        {
+          "path": "outputs/normal_approx/GSE62147_TB_3gene_treatment_sample_scores.csv",
+          "bytes": 2726,
+          "sha256": "ee7b5f7fd5ccf4494e8d4c7f8eb12bb9c7c8fbfc58f46b62806daff4ca89ffe2"
+        },
+        {
+          "path": "outputs/normal_approx/LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+          "bytes": 9793,
+          "sha256": "4b6932897ccc650aeaf9c8de5932898643f9d3cb9bb766c88ff50614444b25a1"
+        },
+        {
+          "path": "outputs/normal_approx/LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+          "bytes": 10390,
+          "sha256": "739e4e20b4f4f97d651139dd36856fc8e4c5ddd5f7448dc1af0a4584feabc329"
+        },
+        {
+          "path": "outputs/normal_approx/TB_vs_Control_10gene_fixed_score_roc_points.csv",
+          "bytes": 16088,
+          "sha256": "b3844a4016dd9b8a5dbc32c167539799f5e1fdae484291227de837c34f9df25a"
+        },
+        {
+          "path": "outputs/normal_approx/TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+          "bytes": 16870,
+          "sha256": "d0ddd475764e979af5eab8e0723b644f87b2ea99688ba9bb24a569cb6a7aea38"
+        },
+        {
+          "path": "outputs/normal_approx/TB_vs_Control_3gene_fixed_score_roc_points.csv",
+          "bytes": 16287,
+          "sha256": "a97b77ce2f26d14e73af77901214f268f695d34f936fb2abe9a17cff8cb6c41c"
+        },
+        {
+          "path": "outputs/normal_approx/TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+          "bytes": 16880,
+          "sha256": "ff2a1486efe32e06672493238c142be5d092d5bed37e69d40f7ed2240444e50e"
+        },
+        {
+          "path": "outputs/normal_approx/TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+          "bytes": 19282,
+          "sha256": "7ad9e043de4b59ecd0182e55453230f0bd029e9b40ffaa61123119fdf63e65c9"
+        },
+        {
+          "path": "outputs/normal_approx/TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+          "bytes": 20430,
+          "sha256": "a12006b3b33b58286c490c63c5626666f4d435db9895ab4f07ba300e6474d9f7"
+        },
+        {
+          "path": "outputs/normal_approx/TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+          "bytes": 19775,
+          "sha256": "868a7e95fd02ff56ca103614d4bf63538c87df6c5e77f736f30de32008a52854"
+        },
+        {
+          "path": "outputs/normal_approx/TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+          "bytes": 20323,
+          "sha256": "74aac41c6e6787ea053d7c9ead7082506728891e11dd96e0a366725e5ba98a52"
+        },
+        {
+          "path": "outputs/normal_approx/locked_signature_roc_auc_ci.csv",
+          "bytes": 686,
+          "sha256": "66aef0a68622f63db5432f72bc32b26f5cef0e7b71c60fc4c3b24119c4e009b1"
+        },
+        {
+          "path": "outputs/normal_approx/treatment_paired_wilcoxon_3gene_score.csv",
+          "bytes": 613,
+          "sha256": "ce667e72a86fde45c4f1ca627322c9e0c9d7e88b15622091423970f374571324"
+        }
+      ]
+    },
+    {
+      "name": "exact",
+      "command": [
+        "/usr/bin/python3",
+        "-u",
+        "/home/qzj/tb_reproduction_20261207_run01/scripts/fixed_scores_exact.py",
+        "--data-root",
+        "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted",
+        "--output-dir",
+        "/home/qzj/tb_reproduction_20261207_run01/outputs/exact"
+      ],
+      "started_utc": "2026-12-07T05:40:36.931736+00:00",
+      "script_sha256": "d07d1daad65bc7e41ce9cb3763b0ddbe500efdfd53cf95f6b1ea27636a2886a9",
+      "pid": 602676,
+      "exit_code": 0,
+      "elapsed_seconds": 131.57594164367765,
+      "finished_utc": "2026-12-07T05:42:48.507941+00:00",
+      "outputs": [
+        {
+          "path": "outputs/exact/GSE40553_TB_3gene_treatment_sample_scores.csv",
+          "bytes": 17221,
+          "sha256": "e1b1bec1e579a3b2aec9c63b6925758f56cfdc4500209e3aff568dbaca574220"
+        },
+        {
+          "path": "outputs/exact/GSE62147_TB_3gene_treatment_sample_scores.csv",
+          "bytes": 2726,
+          "sha256": "ee7b5f7fd5ccf4494e8d4c7f8eb12bb9c7c8fbfc58f46b62806daff4ca89ffe2"
+        },
+        {
+          "path": "outputs/exact/LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+          "bytes": 9793,
+          "sha256": "4b6932897ccc650aeaf9c8de5932898643f9d3cb9bb766c88ff50614444b25a1"
+        },
+        {
+          "path": "outputs/exact/LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+          "bytes": 10390,
+          "sha256": "739e4e20b4f4f97d651139dd36856fc8e4c5ddd5f7448dc1af0a4584feabc329"
+        },
+        {
+          "path": "outputs/exact/TB_vs_Control_10gene_fixed_score_roc_points.csv",
+          "bytes": 16088,
+          "sha256": "b3844a4016dd9b8a5dbc32c167539799f5e1fdae484291227de837c34f9df25a"
+        },
+        {
+          "path": "outputs/exact/TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+          "bytes": 16870,
+          "sha256": "d0ddd475764e979af5eab8e0723b644f87b2ea99688ba9bb24a569cb6a7aea38"
+        },
+        {
+          "path": "outputs/exact/TB_vs_Control_3gene_fixed_score_roc_points.csv",
+          "bytes": 16287,
+          "sha256": "a97b77ce2f26d14e73af77901214f268f695d34f936fb2abe9a17cff8cb6c41c"
+        },
+        {
+          "path": "outputs/exact/TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+          "bytes": 16880,
+          "sha256": "ff2a1486efe32e06672493238c142be5d092d5bed37e69d40f7ed2240444e50e"
+        },
+        {
+          "path": "outputs/exact/TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+          "bytes": 19282,
+          "sha256": "7ad9e043de4b59ecd0182e55453230f0bd029e9b40ffaa61123119fdf63e65c9"
+        },
+        {
+          "path": "outputs/exact/TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+          "bytes": 20430,
+          "sha256": "a12006b3b33b58286c490c63c5626666f4d435db9895ab4f07ba300e6474d9f7"
+        },
+        {
+          "path": "outputs/exact/TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+          "bytes": 19775,
+          "sha256": "868a7e95fd02ff56ca103614d4bf63538c87df6c5e77f736f30de32008a52854"
+        },
+        {
+          "path": "outputs/exact/TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+          "bytes": 20323,
+          "sha256": "74aac41c6e6787ea053d7c9ead7082506728891e11dd96e0a366725e5ba98a52"
+        },
+        {
+          "path": "outputs/exact/locked_signature_roc_auc_ci.csv",
+          "bytes": 686,
+          "sha256": "66aef0a68622f63db5432f72bc32b26f5cef0e7b71c60fc4c3b24119c4e009b1"
+        },
+        {
+          "path": "outputs/exact/treatment_paired_wilcoxon_3gene_score.csv",
+          "bytes": 742,
+          "sha256": "1650fa7ccab9891fd36b21100d2b221df56474d041dce61b680d662c9930a48c"
+        }
+      ]
+    },
+    {
+      "name": "pca",
+      "command": [
+        "/usr/bin/python3",
+        "-u",
+        "/home/qzj/tb_reproduction_20261207_run01/scripts/pca_before_after.py",
+        "--data-root",
+        "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted",
+        "--output-dir",
+        "/home/qzj/tb_reproduction_20261207_run01/outputs/pca"
+      ],
+      "started_utc": "2026-12-07T05:42:48.587200+00:00",
+      "script_sha256": "5f9b254221bdc48227672ddc6bfa12b96b97cc489f220940e1c8b96efb8e3fd4",
+      "pid": 602954,
+      "exit_code": 0,
+      "elapsed_seconds": 55.735981970094144,
+      "finished_utc": "2026-12-07T05:43:44.323336+00:00",
+      "outputs": [
+        {
+          "path": "outputs/pca/Supplementary_Figure_S1_PCA_before_after_COCONUT.png",
+          "bytes": 1040966,
+          "sha256": "81ec954d050286387afa4bc7d7c4125b792ed45d1cf366697948a047f6985d0a"
+        }
+      ]
+    }
+  ],
+  "current_step": "pca",
+  "finished_utc": "2026-12-07T05:43:44.329531+00:00"
+}

@@ -1,0 +1,9 @@
+analysis,signature,groups,positive_label,n,n_positive,n_negative,auc,ci_low,ci_high,missing_genes
+BCG_GSE19491_TB_Control_10gene_fixed_score,TB_Control_10gene,TB vs Control_BCG,TB,123,89,34,0.9051553205551883,0.8493058035130191,0.9522754329004328,
+BCG_GSE29536_TB_Control_10gene_fixed_score,TB_Control_10gene,TB vs Control_BCG,TB,12,9,3,1.0,1.0,1.0,
+OtherDisease_GSE144127_TB_Control_10gene_fixed_score,TB_Control_10gene,TB vs Other_Disease,TB,425,100,325,0.835323076923077,0.786923529019958,0.8793860834351096,
+OtherDisease_GSE37250_TB_Control_10gene_fixed_score,TB_Control_10gene,TB vs Other_Disease,TB,180,97,83,0.8067320829710595,0.7361104082321188,0.86995559062571,
+BCG_GSE19491_TB_3gene_fixed_score,TB_3gene,TB vs Control_BCG,TB,123,89,34,0.9206873760740251,0.8695464917543956,0.9614943698277031,
+BCG_GSE29536_TB_3gene_fixed_score,TB_3gene,TB vs Control_BCG,TB,12,9,3,1.0,1.0,1.0,
+OtherDisease_GSE144127_TB_3gene_fixed_score,TB_3gene,TB vs Other_Disease,TB,425,100,325,0.8338461538461538,0.7846709077636064,0.878669485472243,
+OtherDisease_GSE37250_TB_3gene_fixed_score,TB_3gene,TB vs Other_Disease,TB,180,97,83,0.8088436219103217,0.7381061656090658,0.8720549943883278,

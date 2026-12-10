@@ -1,0 +1,176 @@
+[
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/core/COCONUT_1.TB.vs.Control/GSE107995.expr.txt",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\core\\COCONUT_1.TB.vs.Control\\GSE107995.expr.txt",
+    "sha256": "62dd8c92fc74b9e9cae1234ac4281f800ec082b1af9684c52cd97b0381e629a9",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/core/COCONUT_1.TB.vs.Control/GSE107995.pheno.txt",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\core\\COCONUT_1.TB.vs.Control\\GSE107995.pheno.txt",
+    "sha256": "bcbdbccaf332f01569b09acb0b1e76914019fea3a622e35de16a30d13a1358d5",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/external/TB_revision_external_files_20260707/GSE37250_split_gene_matrix.txt",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\external\\TB_revision_external_files_20260707\\GSE37250_split_gene_matrix.txt",
+    "sha256": "f584d9dd8a0d32306604232444fe4d6938b3392d75b1b57f45ddcf3ce08afbd2",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/external/TB_revision_external_files_20260707/GSE37250_pheno.txt",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\external\\TB_revision_external_files_20260707\\GSE37250_pheno.txt",
+    "sha256": "c07ef47f5ee3c1a0e061465906e78cce8b7e8ca7d9fe3ceec6cad923735fec15",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/external/TB_revision_external_files_20260707/GSE144127_TPM_correct_symbol.txt",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\external\\TB_revision_external_files_20260707\\GSE144127_TPM_correct_symbol.txt",
+    "sha256": "f8d6b62b34a52277bb7cf7ddadeded4cc176e017f54565919e34306bb555a5b8",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/external/TB_revision_external_files_20260707/GSE144127_pheno.txt",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\external\\TB_revision_external_files_20260707\\GSE144127_pheno.txt",
+    "sha256": "a194e3bb8bcbf7ba9daee8d48f1a680c9f22f34b4cfe4d1e9ef1b9a3d593f03b",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/core/COCONUT_1.TB.vs.Control/all_merge_expr.txt",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\core\\COCONUT_1.TB.vs.Control\\all_merge_expr.txt",
+    "sha256": "167d313e11603ff9638aa0a75b8116a8e8a128d6fa8ade04dcf12c9bc94b0e26",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/core/COCONUT_1.TB.vs.Control/TB_Control.pheno",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\core\\COCONUT_1.TB.vs.Control\\TB_Control.pheno",
+    "sha256": "cb6e67bd843f34f0ab1e5fb2d5ba8bff3ebece9c7b28905cd755129c10b3fb8e",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/core/COCONUT_2.TB.vs.LTBI/all_merge_expr.txt",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\core\\COCONUT_2.TB.vs.LTBI\\all_merge_expr.txt",
+    "sha256": "acf5431f621e1a498a56d89584b007cc4fa629d5211b00885fff6dbe160f1b25",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/core/COCONUT_2.TB.vs.LTBI/TB_LTBI.pheno",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\core\\COCONUT_2.TB.vs.LTBI\\TB_LTBI.pheno",
+    "sha256": "1890199c65282f7f0d3e720fe853a91cdb738844bbf9319b96b183ead3c7b820",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_2group_gene.py",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\analysis\\vep\\2.geo-data\\data\\COCONUT\\FFS\\plot_2group_gene.py",
+    "sha256": "d38daf9cab01b755b9465b5e5c5d5d7d5f50ec36ce82d99b40c9a852d059c11d",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/analysis/vep/2.geo-data/data/COCONUT/FFS/Control_TB_plot_import.txt",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\analysis\\vep\\2.geo-data\\data\\COCONUT\\FFS\\Control_TB_plot_import.txt",
+    "sha256": "f6164ea11b2a261020b05123a482f8c88cbe014dbd396634068f5a4f97e40d3a",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/analysis/vep/2.geo-data/data/COCONUT/FFS/RISK6Gene_ScoreTable/Risk6_score_roc.py",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\analysis\\vep\\2.geo-data\\data\\COCONUT\\FFS\\RISK6Gene_ScoreTable\\Risk6_score_roc.py",
+    "sha256": "60b4b9296debb1374da357dafdd8498f895eae77e62aab747c78707aed6eadc5",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/analysis/vep/2.geo-data/data/COCONUT/FFS/RISK6Gene_ScoreTable/risk6_score.sh",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\analysis\\vep\\2.geo-data\\data\\COCONUT\\FFS\\RISK6Gene_ScoreTable\\risk6_score.sh",
+    "sha256": "021fb4c46df11ec7eb41ca8e52afe123344145c23738202bf01496bf9e80c008",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/analysis/vep/2.geo-data/data/COCONUT/FFS/risk6_roc.py",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\analysis\\vep\\2.geo-data\\data\\COCONUT\\FFS\\risk6_roc.py",
+    "sha256": "26477ea31b620e31180d139f8704e8229a47a25d361d8b33528822c1a613236a",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/analysis/vep/2.geo-data/data/COCONUT/FFS/pre_model/risk6.R",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\analysis\\vep\\2.geo-data\\data\\COCONUT\\FFS\\pre_model\\risk6.R",
+    "sha256": "6d4356d394658f97721abaa446bc11eae4807989fc59c2e35050f92a2944676c",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/analysis/vep/2.geo-data/data/COCONUT/FFS/TB_Control_plot/CD274.png",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\analysis\\vep\\2.geo-data\\data\\COCONUT\\FFS\\TB_Control_plot\\CD274.png",
+    "sha256": "91ca22d7b33237a27dcc5178d4ecc162f9e22430b74733ae302edf016b55d1d9",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/analysis/vep/2.geo-data/data/COCONUT/FFS/RISK6Gene_ScoreTable/TB_Control_roc_curve.png",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\analysis\\vep\\2.geo-data\\data\\COCONUT\\FFS\\RISK6Gene_ScoreTable\\TB_Control_roc_curve.png",
+    "sha256": "ac5710d63d97b7450fcdced5cea71b9d437068d4f897e102761f441dab8d0695",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_revision_windows_upload/tb_revision_downloads/extracted/analysis/vep/2.geo-data/data/COCONUT/FFS/RISK6Gene_ScoreTable/TB_LTBI_roc_curve.png",
+    "local_path": "D:\\Codex\\tb_revision_downloads\\extracted\\analysis\\vep\\2.geo-data\\data\\COCONUT\\FFS\\RISK6Gene_ScoreTable\\TB_LTBI_roc_curve.png",
+    "sha256": "f0facbb2bb9676a7d1c90a5537a3565741eac4512704ad394369f89fb9396f9c",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/audit_fig6_fig8.py",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\audit_fig6_fig8.py",
+    "sha256": "b5ef3c05343b4aa6153d910c4677a829e6b5d108363a38436a1c649624c99568",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/risk6_TB_LTBI_scores.csv",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\risk6_TB_LTBI_scores.csv",
+    "sha256": "7cef9f93b060354cd5331384da5ef28db599933133e2d331d905855f3caab73d",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/audit_console.log",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\audit_console.log",
+    "sha256": "4ba8da7a16234d60d3ae1e79a67f931d0cbb0bf36ce480fa24da45bf79402a9a",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/launch_fig_audit.sh",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\launch_fig_audit.sh",
+    "sha256": "09e5d93713665c134ce7a353f6536efcf1ad56c973f8e466d617d2aa0a76275c",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/risk6_TB_Control_scores.csv",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\risk6_TB_Control_scores.csv",
+    "sha256": "8356b5558a8a90f744da29f3fdfe3ccf103b525d9eed34b8217c5497bf71a792",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/risk6_function_details.json",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\risk6_function_details.json",
+    "sha256": "342a51b39849de932d976a402a96b76af5527c25ae215625c39b6def5d8f5335",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/risk6_source_function.py",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\risk6_source_function.py",
+    "sha256": "283ebc69d84e4ba8b3a458a503df08a2ec8b422d427525d91d1c70356cd3db71",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/fig8_test_comparison.csv",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\fig8_test_comparison.csv",
+    "sha256": "74ebaec1df8357592bb3976a2e83d163b7f2d5525b1e6498fc9c0a679c51ffef",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/fig8_CD274_samples.csv",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\fig8_CD274_samples.csv",
+    "sha256": "6ee73f1a498d52fdff690ec83061cc9c5179a815488fd166a5eb8aded17d2c77",
+    "match": true
+  },
+  {
+    "server_path": "/home/qzj/tb_figure_audit_20261207_run01/audit_status.json",
+    "local_path": "D:\\Codex\\TB_fig6_fig8_audit_20261207\\server_run\\audit_status.json",
+    "sha256": "e71850d04ca2eca6b261de333d0e214678bc8c9322760e5c1bb572f6b2f0a992",
+    "match": true
+  }
+]

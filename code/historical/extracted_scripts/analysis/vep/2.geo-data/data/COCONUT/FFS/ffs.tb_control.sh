@@ -1,0 +1,1 @@
+python FFS.py -e ../3.LTBI.vs.Control/all_merge_expr.txt -g LTBI_Control_only_diff_selected.genes -s ../3.LTBI.vs.Control/LTBI_Control.pheno  -or LTBI_Control_roc_curve.pdf -og LTBI_Control_selected.genes -o LTBI_Control_summary.txt

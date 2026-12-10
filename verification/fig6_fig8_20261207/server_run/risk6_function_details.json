@@ -1,0 +1,72 @@
+{
+  "TB_Control": {
+    "available_up": [
+      "SERPING1"
+    ],
+    "available_down": [
+      "TUBGCP6",
+      "TRMT2A"
+    ],
+    "input_shape": [
+      15892,
+      456
+    ],
+    "mapping_used": {
+      "Control": 0,
+      "TB": 1
+    },
+    "mapping_in_archived_main": {
+      "Control": 0,
+      "TB": 1
+    },
+    "mapping_override_required": false,
+    "warnings": [
+      "invalid value encountered in log2"
+    ],
+    "per_gene_values_le_minus1": {
+      "SERPING1": 18,
+      "TUBGCP6": 52,
+      "TRMT2A": 28
+    },
+    "python": "3.10.12 (main, May 27 2025, 17:12:29) [GCC 11.4.0]",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  },
+  "TB_LTBI": {
+    "available_up": [
+      "GBP2",
+      "SERPING1"
+    ],
+    "available_down": [
+      "TUBGCP6",
+      "TRMT2A",
+      "SDR39U1"
+    ],
+    "input_shape": [
+      13810,
+      582
+    ],
+    "mapping_used": {
+      "LTBI": 0,
+      "TB": 1
+    },
+    "mapping_in_archived_main": {
+      "Control": 0,
+      "TB": 1
+    },
+    "mapping_override_required": true,
+    "warnings": [
+      "invalid value encountered in log2"
+    ],
+    "per_gene_values_le_minus1": {
+      "GBP2": 0,
+      "SERPING1": 78,
+      "TUBGCP6": 15,
+      "TRMT2A": 5,
+      "SDR39U1": 6
+    },
+    "python": "3.10.12 (main, May 27 2025, 17:12:29) [GCC 11.4.0]",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  }
+}

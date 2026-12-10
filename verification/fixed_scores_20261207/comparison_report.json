@@ -1,0 +1,226 @@
+[
+  {
+    "variant": "normal_approx",
+    "file": "GSE40553_TB_3gene_treatment_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 166,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "GSE62147_TB_3gene_treatment_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 52,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 278,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 277,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "TB_vs_Control_10gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 457,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 456,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "TB_vs_Control_3gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 457,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 456,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 583,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 582,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 583,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 582,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "locked_signature_roc_auc_ci.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 5,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "normal_approx",
+    "file": "treatment_paired_wilcoxon_3gene_score.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 5,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "GSE40553_TB_3gene_treatment_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 166,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "GSE62147_TB_3gene_treatment_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 52,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "LTBI_vs_Control_10gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 278,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "LTBI_vs_Control_10gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 277,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "TB_vs_Control_10gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 457,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "TB_vs_Control_10gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 456,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "TB_vs_Control_3gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 457,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "TB_vs_Control_3gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 456,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "TB_vs_LTBI_10gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 583,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "TB_vs_LTBI_10gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 582,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "TB_vs_LTBI_3gene_fixed_score_roc_points.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 583,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "TB_vs_LTBI_3gene_fixed_score_sample_scores.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 582,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "locked_signature_roc_auc_ci.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 5,
+    "numeric_equivalent_1e_minus12": true
+  },
+  {
+    "variant": "exact",
+    "file": "treatment_paired_wilcoxon_3gene_score.csv",
+    "reference_exists": true,
+    "byte_equal": false,
+    "rows": 5,
+    "numeric_equivalent_1e_minus12": true
+  }
+]

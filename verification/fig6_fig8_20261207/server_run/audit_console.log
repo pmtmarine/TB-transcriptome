@@ -1,0 +1,18 @@
+CD274 A 3.345e-08 3.269e-14
+CD274 B 1.400e-05 1.496e-05
+CD274 C 7.362e-06 9.778e-05
+CD274 D 4.915e-12 1.975e-14
+警告：使用了部分基因计算RISK6得分
+可用的上调基因: ['SERPING1']
+可用的下调基因: ['TUBGCP6', 'TRMT2A']
+警告：使用了部分基因计算RISK6得分
+可用的上调基因: ['GBP2', 'SERPING1']
+可用的下调基因: ['TUBGCP6', 'TRMT2A', 'SDR39U1']
+Traceback (most recent call last):
+  File "/home/qzj/tb_figure_audit_20261207_run01/audit_fig6_fig8.py", line 110, in <module>
+    if __name__=='__main__': main()
+  File "/home/qzj/tb_figure_audit_20261207_run01/audit_fig6_fig8.py", line 90, in main
+    valid=[r for r in scores if np.isfinite(float(r['score']))]
+  File "/home/qzj/tb_figure_audit_20261207_run01/audit_fig6_fig8.py", line 90, in <listcomp>
+    valid=[r for r in scores if np.isfinite(float(r['score']))]
+ValueError: could not convert string to float: ''

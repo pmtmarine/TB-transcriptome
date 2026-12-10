@@ -1,0 +1,167 @@
+SampleID,title,disease,time_raw,patient_id,month,score
+GSM996267,2083-2,disease: PTB,time point (months): 2,2083,2.0,-0.05422073999999996
+GSM996268,2055-5,disease: PTB,time point (months): 5,2055,5.0,0.466298105
+GSM996269,2083-4,disease: PTB,time point (months): 4,2083,4.0,0.8303539799999999
+GSM996270,2030-5,disease: PTB,time point (months): 5,2030,5.0,3.4053191500000004
+GSM996271,2065-1,disease: PTB,time point (months): 1,2065,1.0,-1.105652783
+GSM996272,2074-2,disease: PTB,time point (months): 2,2074,2.0,-1.352650655
+GSM996273,2074-5,disease: PTB,time point (months): 5,2074,5.0,-0.9899993199999999
+GSM996274,2009-4,disease: PTB,time point (months): 4,2009,4.0,1.5256108739999998
+GSM996275,2065-2,disease: PTB,time point (months): 2,2065,2.0,2.8046064050000004
+GSM996276,2030-4,disease: PTB,time point (months): 4,2030,4.0,0.649515633
+GSM996277,2004-2,disease: PTB,time point (months): 2,2004,2.0,2.654462335
+GSM996278,2055-1,disease: PTB,time point (months): 1,2055,1.0,1.2885218150000002
+GSM996279,2055-2,disease: PTB,time point (months): 2,2055,2.0,-0.18966960349999995
+GSM996280,2083-3,disease: PTB,time point (months): 3,2083,3.0,-0.714990615
+GSM996281,2074-4,disease: PTB,time point (months): 4,2074,4.0,-0.244139196
+GSM996282,2074-1,disease: PTB,time point (months): 1,2074,1.0,1.4361143159999998
+GSM996283,2074-3,disease: PTB,time point (months): 3,2074,3.0,0.290416236
+GSM996284,2009-1,disease: PTB,time point (months): 1,2009,1.0,-0.20093322499999994
+GSM996285,2083-5,disease: PTB,time point (months): 5,2083,5.0,-1.1997618605
+GSM996286,2009-5,disease: PTB,time point (months): 5,2009,5.0,-0.73437309
+GSM996287,2098-1,disease: PTB,time point (months): 1,2098,1.0,2.7887399250000002
+GSM996288,2098-3,disease: PTB,time point (months): 3,2098,3.0,0.8952979745
+GSM996289,2083-1,disease: PTB,time point (months): 1,2083,1.0,2.269482148
+GSM996290,2004-5,disease: PTB,time point (months): 5,2004,5.0,-0.6201548549999999
+GSM996291,2065-3,disease: PTB,time point (months): 3,2065,3.0,3.87943629
+GSM996292,2065-5,disease: PTB,time point (months): 5,2065,5.0,-0.546977516
+GSM996293,2004-1,disease: PTB,time point (months): 1,2004,1.0,0.6585297729999999
+GSM996294,2065-4,disease: PTB,time point (months): 4,2065,4.0,0.35904478
+GSM996295,2030-2,disease: PTB,time point (months): 2,2030,2.0,0.537905213
+GSM996296,2030-1,disease: PTB,time point (months): 1,2030,1.0,2.2989642385
+GSM996297,2098-5,disease: PTB,time point (months): 5,2098,5.0,-0.28739356699999996
+GSM996298,2009-3,disease: PTB,time point (months): 3,2009,3.0,0.15391349850000002
+GSM996299,2009-2,disease: PTB,time point (months): 2,2009,2.0,2.9316720800000002
+GSM996300,2098-4,disease: PTB,time point (months): 4,2098,4.0,0.390353435
+GSM996311,active TB pre-treatment [418/0],disease: PTB,time point (months): 0,418,0.0,7.949101499999999
+GSM996312,active TB 2 weeks post treatment [422/0.5],disease: PTB,time point (months): 0.5,422,0.5,3.6029059500000002
+GSM996314,active TB pre-treatment [419/0],disease: PTB,time point (months): 0,419,0.0,2.8549404000000003
+GSM996317,active TB 2 months post treatment [416/02],disease: PTB,time point (months): 2,416,2.0,-2.31969694
+GSM996318,active TB 6 months post treatment [419/06],disease: PTB,time point (months): 6,419,6.0,-3.48850728
+GSM996319,active TB 6 months post treatment [404/06],disease: PTB,time point (months): 6,404,6.0,-2.42836596
+GSM996320,active TB pre-treatment [414/0],disease: PTB,time point (months): 0,414,0.0,3.23394029
+GSM996322,active TB 2 months post treatment [424/02],disease: PTB,time point (months): 2,424,2.0,6.193709200000001
+GSM996325,active TB 2 months post treatment [414/02],disease: PTB,time point (months): 2,414,2.0,-0.25960708499999996
+GSM996326,active TB 12 months post treatment [407/12],disease: PTB,time point (months): 12,407,12.0,-2.7677907250000002
+GSM996328,active TB pre-treatment [407/0],disease: PTB,time point (months): 0,407,0.0,6.3912169
+GSM996329,active TB 12 months post treatment [415/12],disease: PTB,time point (months): 12,415,12.0,-1.183014615
+GSM996330,active TB 12 months post treatment [401/12],disease: PTB,time point (months): 12,401,12.0,-0.9265847199999999
+GSM996331,active TB 2 months post treatment [440/02],disease: PTB,time point (months): 2,440,2.0,0.661304224
+GSM996332,active TB pre-treatment [412/0],disease: PTB,time point (months): 0,412,0.0,4.37259555
+GSM996333,active TB 2 weeks post treatment [427/0.5],disease: PTB,time point (months): 0.5,427,0.5,3.1919632399999998
+GSM996335,active TB 2 months post treatment [412/02],disease: PTB,time point (months): 2,412,2.0,3.320473
+GSM996337,active TB pre-treatment [431/0],disease: PTB,time point (months): 0,431,0.0,4.943118800000001
+GSM996338,active TB 2 months post treatment [427/02],disease: PTB,time point (months): 2,427,2.0,5.02678322
+GSM996339,active TB pre-treatment [433/0],disease: PTB,time point (months): 0,433,0.0,7.42735945
+GSM996341,active TB 12 months post treatment [438/12],disease: PTB,time point (months): 12,438,12.0,-1.870859615
+GSM996342,active TB 12 months post treatment [431/12],disease: PTB,time point (months): 12,431,12.0,-3.35883933
+GSM996343,active TB 12 months post treatment [427/12],disease: PTB,time point (months): 12,427,12.0,-1.9830880450000001
+GSM996344,active TB 2 weeks post treatment [414/0.5],disease: PTB,time point (months): 0.5,414,0.5,1.4224645900000001
+GSM996345,active TB 6 months post treatment [403/06],disease: PTB,time point (months): 6,403,6.0,-2.078841235
+GSM996346,active TB 2 weeks post treatment [431/0.5],disease: PTB,time point (months): 0.5,431,0.5,2.25256847
+GSM996347,active TB 2 months post treatment [431/02],disease: PTB,time point (months): 2,431,2.0,0.8778474350000001
+GSM996348,active TB 6 months post treatment [427/06],disease: PTB,time point (months): 6,427,6.0,0.5658185609999999
+GSM996349,active TB 6 months post treatment [412/06],disease: PTB,time point (months): 6,412,6.0,-0.377764225
+GSM996350,active TB 2 weeks post treatment [412/0.5],disease: PTB,time point (months): 0.5,412,0.5,4.64496494
+GSM996352,active TB 12 months post treatment [436/12],disease: PTB,time point (months): 12,436,12.0,-3.6469210699999994
+GSM996354,active TB 12 months post treatment [430/12],disease: PTB,time point (months): 12,430,12.0,-1.5458299999999998
+GSM996355,active TB 2 months post treatment [437/02],disease: PTB,time point (months): 2,437,2.0,4.2425694499999995
+GSM996356,active TB 2 months post treatment [432/02],disease: PTB,time point (months): 2,432,2.0,4.0950866
+GSM996359,active TB 2 months post treatment [435/02],disease: PTB,time point (months): 2,435,2.0,3.9102983700000005
+GSM996360,active TB 2 weeks post treatment [419/0.5],disease: PTB,time point (months): 0.5,419,0.5,1.231060026
+GSM996361,active TB pre-treatment [422/0],disease: PTB,time point (months): 0,422,0.0,4.4982107
+GSM996365,active TB 6 months post treatment [402/06],disease: PTB,time point (months): 6,402,6.0,-3.41733819
+GSM996368,active TB 2 months post treatment [421/02],disease: PTB,time point (months): 2,421,2.0,2.10654949
+GSM996369,active TB 12 months post treatment [421/12],disease: PTB,time point (months): 12,421,12.0,1.01586153
+GSM996371,active TB 2 months post treatment [425/02],disease: PTB,time point (months): 2,425,2.0,-2.310457725
+GSM996372,active TB 6 months post treatment [422/06],disease: PTB,time point (months): 6,422,6.0,-1.54431107
+GSM996373,active TB 2 weeks post treatment [430/0.5],disease: PTB,time point (months): 0.5,430,0.5,4.73409105
+GSM996374,active TB pre-treatment [403/0],disease: PTB,time point (months): 0,403,0.0,1.17033415
+GSM996375,active TB pre-treatment [420/0],disease: PTB,time point (months): 0,420,0.0,8.494187
+GSM996376,active TB 12 months post treatment [405/12],disease: PTB,time point (months): 12,405,12.0,-2.5006961700000003
+GSM996378,active TB 6 months post treatment [432/06],disease: PTB,time point (months): 6,432,6.0,-2.5977535
+GSM996379,active TB 2 months post treatment [418/02],disease: PTB,time point (months): 2,418,2.0,1.298486475
+GSM996380,active TB 2 months post treatment [438/02],disease: PTB,time point (months): 2,438,2.0,1.189697546
+GSM996381,active TB 6 months post treatment [420/06],disease: PTB,time point (months): 6,420,6.0,1.2746972950000002
+GSM996383,active TB pre-treatment [440/0],disease: PTB,time point (months): 0,440,0.0,2.8408880400000003
+GSM996384,active TB 2 weeks post treatment [420/0.5],disease: PTB,time point (months): 0.5,420,0.5,7.7691023999999995
+GSM996386,active TB 12 months post treatment [418/12],disease: PTB,time point (months): 12,418,12.0,0.09561849000000011
+GSM996387,active TB 2 weeks post treatment [425/0.5],disease: PTB,time point (months): 0.5,425,0.5,4.75584865
+GSM996388,active TB 2 weeks post treatment [438/0.5],disease: PTB,time point (months): 0.5,438,0.5,6.668426650000001
+GSM996390,active TB pre-treatment [425/0],disease: PTB,time point (months): 0,425,0.0,7.0487564
+GSM996391,active TB 6 months post treatment [421/06],disease: PTB,time point (months): 6,421,6.0,-1.1831288450000002
+GSM996392,active TB 12 months post treatment [412/12],disease: PTB,time point (months): 12,412,12.0,0.687873133
+GSM996393,active TB pre-treatment [427/0],disease: PTB,time point (months): 0,427,0.0,6.50767445
+GSM996394,[429/0],disease: PTB,time point (months): 0,429,0.0,3.0901675500000003
+GSM996395,active TB 12 months post treatment [403/12],disease: PTB,time point (months): 12,403,12.0,-2.55964327
+GSM996396,active TB pre-treatment [413/0],disease: PTB,time point (months): 0,413,0.0,1.5680005650000002
+GSM996398,active TB pre-treatment [402/0],disease: PTB,time point (months): 0,402,0.0,3.8409423790000004
+GSM996399,active TB 2 weeks post treatment [413/0.5],disease: PTB,time point (months): 0.5,413,0.5,-1.24229454
+GSM996400,active TB 2 weeks post treatment [436/0.5],disease: PTB,time point (months): 0.5,436,0.5,2.73830844
+GSM996401,active TB 2 months post treatment [420/02],disease: PTB,time point (months): 2,420,2.0,3.4193943000000004
+GSM996402,active TB 6 months post treatment [437/06],disease: PTB,time point (months): 6,437,6.0,-1.180465465
+GSM996403,active TB 6 months post treatment [425/06],disease: PTB,time point (months): 6,425,6.0,-2.50392295
+GSM996404,active TB pre-treatment [404/0],disease: PTB,time point (months): 0,404,0.0,5.3999102
+GSM996405,active TB 2 weeks post treatment [415/0.5],disease: PTB,time point (months): 0.5,415,0.5,0.8301375099999999
+GSM996406,active TB pre-treatment [430/0],disease: PTB,time point (months): 0,430,0.0,4.6628516
+GSM996407,active TB 12 months post treatment [422/12],disease: PTB,time point (months): 12,422,12.0,-2.2876508199999996
+GSM996408,active TB pre-treatment [401/0],disease: PTB,time point (months): 0,401,0.0,8.95395885
+GSM996409,active TB 12 months post treatment [435/12],disease: PTB,time point (months): 12,435,12.0,-0.8669288049999999
+GSM996410,active TB pre-treatment [438/0],disease: PTB,time point (months): 0,438,0.0,9.82662495
+GSM996412,active TB 6 months post treatment [436/06],disease: PTB,time point (months): 6,436,6.0,-3.15049888
+GSM996414,active TB 6 months post treatment [429/06],disease: PTB,time point (months): 6,429,6.0,-4.30456349
+GSM996415,active TB 2 weeks post treatment [429/0.5],disease: PTB,time point (months): 0.5,429,0.5,1.24686886
+GSM996417,active TB 2 months post treatment [429/02],disease: PTB,time point (months): 2,429,2.0,-2.0668056249999998
+GSM996419,active TB 6 months post treatment [414/06],disease: PTB,time point (months): 6,414,6.0,0.31367206000000003
+GSM996420,active TB pre-treatment [421/0],disease: PTB,time point (months): 0,421,0.0,6.1817591499999995
+GSM996421,active TB 12 months post treatment [433/12],disease: PTB,time point (months): 12,433,12.0,7.005042349999999
+GSM996422,active TB 2 weeks post treatment [432/0.5],disease: PTB,time point (months): 0.5,432,0.5,3.9556505499999997
+GSM996423,active TB 2 weeks post treatment [440/0.5],disease: PTB,time point (months): 0.5,440,0.5,3.22532485
+GSM996424,active TB 2 months post treatment [433/02],disease: PTB,time point (months): 2,433,2.0,4.45340225
+GSM996425,active TB 2 months post treatment [415/02],disease: PTB,time point (months): 2,415,2.0,-0.59435391
+GSM996426,active TB 2 weeks post treatment [437/0.5],disease: PTB,time point (months): 0.5,437,0.5,2.83785706
+GSM996427,active TB 12 months post treatment [419/12],disease: PTB,time point (months): 12,419,12.0,-2.75660178
+GSM996428,active TB 12 months post treatment [404/12],disease: PTB,time point (months): 12,404,12.0,-3.03368217
+GSM996429,active TB pre-treatment [437/0],disease: PTB,time point (months): 0,437,0.0,7.11374835
+GSM996430,active TB 12 months post treatment [440/12],disease: PTB,time point (months): 12,440,12.0,-3.18584419
+GSM996431,active TB 2 weeks post treatment [433/0.5],disease: PTB,time point (months): 0.5,433,0.5,3.59173234
+GSM996433,active TB 2 weeks post treatment [421/0.5],disease: PTB,time point (months): 0.5,421,0.5,6.09875705
+GSM996434,active TB pre-treatment [424/0],disease: PTB,time point (months): 0,424,0.0,8.72137665
+GSM996436,active TB 2 months post treatment [422/02],disease: PTB,time point (months): 2,422,2.0,2.9699486
+GSM996437,active TB 12 months post treatment [432/12],disease: PTB,time point (months): 12,432,12.0,-4.5119915
+GSM996438,active TB pre-treatment [435/0],disease: PTB,time point (months): 0,435,0.0,7.126860799999999
+GSM996440,active TB 2 months post treatment [419/02],disease: PTB,time point (months): 2,419,2.0,-2.73104104
+GSM996441,active TB 2 weeks post treatment [403/0.5],disease: PTB,time point (months): 0.5,403,0.5,2.62747837
+GSM996442,active TB 6 months post treatment [435/06],disease: PTB,time point (months): 6,435,6.0,-0.9767561
+GSM996444,active TB 6 months post treatment [416/06],disease: PTB,time point (months): 6,416,6.0,-0.46785855499999995
+GSM996445,active TB 12 months post treatment [420/12],disease: PTB,time point (months): 12,420,12.0,-0.900978805
+GSM996446,active TB 12 months post treatment [424/12],disease: PTB,time point (months): 12,424,12.0,-0.5574686649999999
+GSM996447,active TB 2 weeks post treatment [418/0.5],disease: PTB,time point (months): 0.5,418,0.5,3.8014676000000005
+GSM996448,active TB 2 weeks post treatment [435/0.5],disease: PTB,time point (months): 0.5,435,0.5,6.46761305
+GSM996450,active TB 12 months post treatment [429/12],disease: PTB,time point (months): 12,429,12.0,-0.7318208500000001
+GSM996451,active TB 2 weeks post treatment [407/0.5],disease: PTB,time point (months): 0.5,407,0.5,5.6300263
+GSM996452,active TB 12 months post treatment [416/12],disease: PTB,time point (months): 12,416,12.0,-0.25908493
+GSM996453,active TB 12 months post treatment [402/12],disease: PTB,time point (months): 12,402,12.0,-0.766041509
+GSM996454,active TB 6 months post treatment [413/06],disease: PTB,time point (months): 6,413,6.0,-2.8129908300000004
+GSM996455,active TB 6 months post treatment [407/06],disease: PTB,time point (months): 6,407,6.0,-1.23067237
+GSM996456,active TB 6 months post treatment [440/06],disease: PTB,time point (months): 6,440,6.0,-2.30394577
+GSM996457,active TB pre-treatment [436/0],disease: PTB,time point (months): 0,436,0.0,6.6518228
+GSM996458,active TB 6 months post treatment [415/06],disease: PTB,time point (months): 6,415,6.0,-2.229116416
+GSM996459,active TB 12 months post treatment [425/12],disease: PTB,time point (months): 12,425,12.0,-2.78956427
+GSM996460,active TB 2 months post treatment [413/02],disease: PTB,time point (months): 2,413,2.0,-0.8862471624999999
+GSM996461,active TB 2 months post treatment [430/02],disease: PTB,time point (months): 2,430,2.0,0.8714649799999998
+GSM996462,active TB 2 weeks post treatment [424/0.5],disease: PTB,time point (months): 0.5,424,0.5,6.909466050000001
+GSM996463,active TB 2 months post treatment [404/02],disease: PTB,time point (months): 2,404,2.0,-1.8160300619999998
+GSM996464,active TB 12 months post treatment [437/12],disease: PTB,time point (months): 12,437,12.0,2.9583521200000003
+GSM996467,active TB pre-treatment [432/0],disease: PTB,time point (months): 0,432,0.0,7.05466575
+GSM996468,active TB 6 months post treatment [405/06],disease: PTB,time point (months): 6,405,6.0,-1.743714323
+GSM996469,active TB pre-treatment [416/0],disease: PTB,time point (months): 0,416,0.0,3.1267979
+GSM996472,active TB pre-treatment [405/0],disease: PTB,time point (months): 0,405,0.0,8.00871295
+GSM996473,active TB 2 months post treatment [436/02],disease: PTB,time point (months): 2,436,2.0,4.6819208
+GSM996474,active TB 6 months post treatment [438/06],disease: PTB,time point (months): 6,438,6.0,-0.20709013999999998
+GSM996475,active TB pre-treatment [415/0],disease: PTB,time point (months): 0,415,0.0,5.8311817999999995
+GSM996476,active TB 12 months post treatment [414/12],disease: PTB,time point (months): 12,414,12.0,-0.23226233900000012
+GSM996477,active TB 6 months post treatment [431/06],disease: PTB,time point (months): 6,431,6.0,-3.75803665
+GSM996478,active TB 2 weeks post treatment [404/0.5],disease: PTB,time point (months): 0.5,404,0.5,-0.007122045000000021
+GSM996479,active TB 6 months post treatment [430/06],disease: PTB,time point (months): 6,430,6.0,-2.64393234
+GSM996480,active TB 12 months post treatment [413/12],disease: PTB,time point (months): 12,413,12.0,0.07928038000000001

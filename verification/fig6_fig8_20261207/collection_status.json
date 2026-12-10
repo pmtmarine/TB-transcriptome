@@ -1,0 +1,7 @@
+{
+  "state": "collected_from_existing_scores",
+  "original_wrapper": "failed at final CSV parsing; audit_status.json is stale, not running",
+  "scientific_scoring_retried": false,
+  "auc_method": "pairwise positive-negative concordance, ties weight 0.5",
+  "missing_policy": "blank/NaN excluded only for comparison to archived plotting code; count reported, not endorsed"
+}

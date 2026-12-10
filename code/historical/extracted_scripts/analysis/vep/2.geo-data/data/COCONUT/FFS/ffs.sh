@@ -1,0 +1,1 @@
+python FFS.py -e ../3.LTBI.vs.Control/all_merge_expr.txt -g /home/public/tb/2.get-geodata/new_data/matrix/Control_LTBI_t1.genes -s ../3.LTBI.vs.Control/LTBI_Control.pheno -or LTBI_Control_roc_curve.png -og LTBI_Control_selected.genes -o LTBI_Control_summary.txt

@@ -1,0 +1,3 @@
+Control	LTBI	GSE107995	/home/public/tb/2.get-geodata/new_data/GSE107995/GSE107995_norm_counts_TPM_symbol.txt	/home/public/tb/2.get-geodata/new_data/GSE107995/pheno.txt
+HIV	LTBI_HIV	GSE37250	/home/public/tb/2.get-geodata/new_data/GSE37250/GSE37250_split_gene_matrix.txt	/home/public/tb/2.get-geodata/new_data/GSE37250/pheno.txt
+HIV	LTBI	GSE37250	/home/public/tb/2.get-geodata/new_data/GSE37250/GSE37250_split_gene_matrix.txt	/home/public/tb/2.get-geodata/new_data/GSE37250/pheno.txt

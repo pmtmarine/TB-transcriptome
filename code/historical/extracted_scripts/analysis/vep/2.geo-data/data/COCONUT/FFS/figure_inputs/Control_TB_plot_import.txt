@@ -1,0 +1,4 @@
+Control	TB	GSE107995	/home/public/tb/2.get-geodata/new_data/GSE107995/GSE107995_norm_counts_TPM_symbol.txt	/home/public/tb/2.get-geodata/new_data/GSE107995/pheno.txt
+HIV	TB_HIV	GSE37250	/home/public/tb/2.get-geodata/new_data/GSE37250/GSE37250_split_gene_matrix.txt	/home/public/tb/2.get-geodata/new_data/GSE37250/pheno.txt
+HIV	TB	GSE37250	/home/public/tb/2.get-geodata/new_data/GSE37250/GSE37250_split_gene_matrix.txt	/home/public/tb/2.get-geodata/new_data/GSE37250/pheno.txt
+Other_Disease	TB	GSE144127	/home/public/tb/2.get-geodata/new_data/GSE144127/GSE144127_TPM_correct_symbol.txt	/home/public/tb/2.get-geodata/new_data/GSE144127/pheno.txt
