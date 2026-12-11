@@ -24,9 +24,19 @@ verification/                       Run outputs and results
 tools/verify_archive.py             Archive integrity check
 ```
 
+## Compressed data files
+To keep each file below GitHub's size limit, the large expression matrices are stored as ZIP archives with a `.txt.zip` suffix (e.g. `all_merge_expr.txt.zip`). To use them, unzip each file first:
+
+```bash
+# Unzip all compressed matrices in place (Linux/macOS/WSL)
+find data -name '*.zip' -exec sh -c 'unzip -o "$1" -d "$(dirname "$1")"' _ {} \;
+```
+
+On Windows, extract the `.zip` files with File Explorer or 7-Zip. After extraction, the files recover their original `.txt` names.
+
 ## Integrity check
 From the archive root, run:
 ```bash
 python tools/verify_archive.py
 ```
-The file manifest is provided in `metadata/SHA256SUMS.txt`.
+The file manifest is provided in `metadata/SHA256SUMS.txt`. Note that the checksums were computed on the original (uncompressed) files; run the check after extracting the ZIP archives.
