@@ -1,11 +1,11 @@
-# 数据文件
+# Data files
 
-`extracted/` 目录包含表达矩阵、表型文件和数据列表。
+The `extracted/` directory contains expression matrices, phenotype files, and data lists.
 
-- `core/COCONUT_1.TB.vs.Control/`：TB/Control 合并表达矩阵、分队列矩阵与表型。
-- `core/COCONUT_2.TB.vs.LTBI/`：TB/LTBI 合并表达矩阵、分队列矩阵与表型。
-- `core/COCONUT_3.LTBI.vs.Control/`：LTBI/Control 合并表达矩阵、分队列矩阵与表型。
-- `analysis/2.get-geodata/new_data/GSE40553/`、`GSE62147/`：治疗随访矩阵与表型。
-- `external/TB_revision_external_files_20260707/`：外部队列矩阵与表型。
+- `core/COCONUT_1.TB.vs.Control/`: merged TB/Control expression matrix, per-cohort matrices, and phenotypes.
+- `core/COCONUT_2.TB.vs.LTBI/`: merged TB/LTBI expression matrix, per-cohort matrices, and phenotypes.
+- `core/COCONUT_3.LTBI.vs.Control/`: merged LTBI/Control expression matrix, per-cohort matrices, and phenotypes.
+- `analysis/2.get-geodata/new_data/GSE40553/` and `GSE62147/`: treatment follow-up matrices and phenotypes.
+- `external/TB_revision_external_files_20260707/`: external cohort matrices and phenotypes.
 
-签名基因定义见 `../metadata/fixed_signature_genes.csv`。
+Signature gene definitions are provided in `../metadata/fixed_signature_genes.csv`.

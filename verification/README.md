@@ -1,4 +1,4 @@
-# 运行结果目录
+# Run results directory
 
-- `fixed_scores_20261207/`：固定评分、配对检验与 PCA 的运行输出、脚本和结果表。
-- `fig6_fig8_20261207/`：图 6 与图 8 相关的数值输出、比较表与图像预览文件。
+- `fixed_scores_20261207/`: run outputs, scripts, and result tables for fixed scoring, paired tests, and PCA.
+- `fig6_fig8_20261207/`: numerical outputs, comparison tables, and figure preview files related to Figs 6 and 8.

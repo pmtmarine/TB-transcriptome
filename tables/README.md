@@ -1,6 +1,6 @@
-# 补充表
+# Supplementary tables
 
-`historical/` 目录包含三张补充表：
-- 数据集分配表
-- ROC AUC 95% CI 表
-- 治疗配对分析表
+The `historical/` directory contains three supplementary tables:
+- Dataset allocation table
+- ROC AUC 95% CI table
+- Treatment paired-analysis table

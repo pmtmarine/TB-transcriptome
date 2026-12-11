@@ -1,8 +1,8 @@
-# 数据与方法说明
+# Data and methods notes
 
-本目录按图号组织图像、代码、输入与输出文件。
+This archive organizes figures, code, inputs, and outputs by figure number.
 
-- 各比较使用的表达矩阵、表型与基因列表见 `data/extracted/` 与 `code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/figure_inputs/`。
-- 固定签名基因定义见 `metadata/fixed_signature_genes.csv`。
-- 评分结果、ROC 坐标与检验结果表见 `results/reference/`。
-- 图与代码的对应关系见根目录 [图—代码对应表](FIGURE_CODE_MAP.md)。
+- The expression matrices, phenotypes, and gene lists used for each comparison are located in `data/extracted/` and in `code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/figure_inputs/`.
+- Fixed signature gene definitions are provided in `metadata/fixed_signature_genes.csv`.
+- Scoring results, ROC coordinates, and test result tables are provided in `results/reference/`.
+- The figure-to-code correspondence is listed in the root-level [Figure-to-code map](FIGURE_CODE_MAP.md).

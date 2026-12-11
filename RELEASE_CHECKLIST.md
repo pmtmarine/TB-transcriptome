@@ -1,9 +1,9 @@
-# 归档文件清单
+# Release checklist
 
-- [x] 10 张图像文件按图号建立目录与说明。
-- [x] Fig 2–6 的 ROC/CI 与箱线图、S1 的 PCA 图按图号归档。
-- [x] 分析与绘图脚本、签名基因列表、分组表与结果文本归档。
-- [x] 数据矩阵、表型、补充表与结果表归档。
-- [x] SHA-256 文件清单已生成，见 `metadata/SHA256SUMS.txt`。
+- [x] Ten figure files organized into per-figure directories with notes.
+- [x] ROC/CI and box plots for Figs 2–6, and PCA plots for S1, archived by figure number.
+- [x] Analysis and plotting scripts, signature gene lists, grouping tables, and result text files archived.
+- [x] Data matrices, phenotypes, supplementary tables, and result tables archived.
+- [x] SHA-256 checksum manifest generated; see `metadata/SHA256SUMS.txt`.
 
-按图号查找文件见 [图—代码对应表](FIGURE_CODE_MAP.md)。
+To locate files by figure number, see the [Figure-to-code map](FIGURE_CODE_MAP.md).

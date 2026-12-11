@@ -1,20 +1,20 @@
-# Fig_02：TB / Control
+# Fig_02: TB / Control
 
-## 图像
-- [Fig 2.tif](./Fig%202.tif)：本图图像文件。
-- [ROC 与 95% CI](./supplied_20261209/roc_with_ci/)：`TB_Control_roc_with_ci.pdf`、`TB_Control_roc_with_ci.png`。
-- [箱线图](./supplied_20261209/boxplots/)：`ANKRD22.pdf`、`BATF2.pdf`。
+## Figure
+- [Fig 2.tif](./Fig%202.tif): figure file for this panel.
+- [ROC and 95% CI](./supplied_20261209/roc_with_ci/): `TB_Control_roc_with_ci.pdf`, `TB_Control_roc_with_ci.png`.
+- [Box plots](./supplied_20261209/boxplots/): `ANKRD22.pdf`, `BATF2.pdf`.
 
-## 代码
-- `code/historical/original_ml_code/FFS.py`：随机森林建模与带置信区间的 ROC 绘制。
-- `code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_2group_gene.py`：两分组基因表达箱线图。
-- `code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_expression.sh`：箱线图运行命令。
+## Code
+- `code/historical/original_ml_code/FFS.py`: random forest modeling and ROC plotting with confidence intervals.
+- `code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_2group_gene.py`: two-group gene expression box plots.
+- `code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_expression.sh`: commands to generate the box plots.
 
-## 输入与输出
-- 基因列表：[figure_inputs](../../code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/figure_inputs/) 中 `TB_Control.figure2.genes`、`Control_TB_plot_import.txt`
-- 表达矩阵与表型：[data/extracted/core/COCONUT_1.TB.vs.Control](../../data/extracted/core/COCONUT_1.TB.vs.Control/)
-- 结果文本：[figure_outputs](../../code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/figure_outputs/) 中 `TB_Control_summary.txt`：Test AUC 0.9100，95% CI [0.8596–0.9505]
+## Inputs and outputs
+- Gene lists: `TB_Control.figure2.genes` and `Control_TB_plot_import.txt` in [figure_inputs](../../code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/figure_inputs/)
+- Expression matrix and phenotypes: [data/extracted/core/COCONUT_1.TB.vs.Control](../../data/extracted/core/COCONUT_1.TB.vs.Control/)
+- Result text: `TB_Control_summary.txt` in [figure_outputs](../../code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/figure_outputs/): test AUC 0.9100, 95% CI [0.8596–0.9505]
 
-共用数据目录：[data/extracted](../../data/extracted/)；签名定义：[fixed_signature_genes.csv](../../metadata/fixed_signature_genes.csv)。
+Shared data directory: [data/extracted](../../data/extracted/); signature definitions: [fixed_signature_genes.csv](../../metadata/fixed_signature_genes.csv).
 
-返回 [图—代码总表](../../FIGURE_CODE_MAP.md)。
+Back to the [Figure-to-code map](../../FIGURE_CODE_MAP.md).

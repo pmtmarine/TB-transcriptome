@@ -1,15 +1,15 @@
-# Fig_08：CD274 表达
+# Fig_08: CD274 expression
 
-## 图像
-- [Fig 8.tiff](./Fig%208.tiff)：本图图像文件。
+## Figure
+- [Fig 8.tiff](./Fig%208.tiff): figure file for this panel.
 
-## 代码
-- `code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_2group_gene.py`：两分组基因表达箱线图与检验标注。
+## Code
+- `code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/plot_2group_gene.py`: two-group gene expression box plots with test annotations.
 
-## 输入与输出
-- 分组表：[figure_inputs](../../code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/figure_inputs/) 中 `Control_TB_plot_import.txt`
-- 表达矩阵：[data/extracted/external/TB_revision_external_files_20260707](../../data/extracted/external/TB_revision_external_files_20260707/)
+## Inputs and outputs
+- Grouping table: `Control_TB_plot_import.txt` in [figure_inputs](../../code/historical/extracted_scripts/analysis/vep/2.geo-data/data/COCONUT/FFS/figure_inputs/)
+- Expression matrix: [data/extracted/external/TB_revision_external_files_20260707](../../data/extracted/external/TB_revision_external_files_20260707/)
 
-共用数据目录：[data/extracted](../../data/extracted/)；签名定义：[fixed_signature_genes.csv](../../metadata/fixed_signature_genes.csv)。
+Shared data directory: [data/extracted](../../data/extracted/); signature definitions: [fixed_signature_genes.csv](../../metadata/fixed_signature_genes.csv).
 
-返回 [图—代码总表](../../FIGURE_CODE_MAP.md)。
+Back to the [Figure-to-code map](../../FIGURE_CODE_MAP.md).
